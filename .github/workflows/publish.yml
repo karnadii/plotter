@@ -37,7 +37,6 @@ jobs:
   publish:
     name: Publish to pub.dev
     needs: verify
-    if: vars.PUBLISH_TO_PUB_DEV == 'true'
     permissions:
       contents: read
       id-token: write

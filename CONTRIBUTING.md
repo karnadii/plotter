@@ -31,14 +31,22 @@ flutter test
 Start the title of a commit with `feat:`, `fix:`, `refactor:`, `perf:`, `test:`,
 `docs:` or `chore:`, and add a `!` when it breaks code that uses the package.
 
-## Release checks
+## Release
 
-CI runs the package checks, previews the pub.dev archive and builds the web
-gallery. See the [gallery guide](example/README.md#web-build) for the manual
-GitHub Pages deployment.
+CI runs the package checks, previews the pub.dev archive and builds the web gallery.
+Every push to `main` that passes also updates the
+[demo](https://karnadii.github.io/plotter/).
 
-A tag such as `v1.0.0-rc.1` must match the version in `pubspec.yaml`. The
-release workflow verifies the tag and runs the checks again. After the first
-manual release, configure [automated publishing](https://dart.dev/tools/pub/automated-publishing)
-on pub.dev and set the GitHub repository variable `PUBLISH_TO_PUB_DEV` to
-`true` to enable publishing from version tags.
+To release a version:
+
+1. Set `version` in `pubspec.yaml` and describe the changes in `CHANGELOG.md`.
+2. Merge that into `main` and wait for CI to pass.
+3. Push a tag with the same version, for example `v1.0.0-rc.2`:
+
+   ```bash
+   git tag v1.0.0-rc.2
+   git push origin v1.0.0-rc.2
+   ```
+
+The release workflow compares the tag with `pubspec.yaml`, runs the checks again and
+publishes to pub.dev. A published version can't be deleted.

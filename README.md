@@ -1,5 +1,9 @@
 # Plotter
 
+[![pub package](https://img.shields.io/pub/v/plotter.svg?include_prereleases)](https://pub.dev/packages/plotter)
+[![CI](https://github.com/karnadii/plotter/actions/workflows/ci.yml/badge.svg)](https://github.com/karnadii/plotter/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/karnadii/plotter/blob/main/LICENSE)
+
 Interactive graphs for Flutter. Give it a formula, an equation, a shape or data, and
 people can move around in it, zoom, read values and drag points, as in a graphing
 calculator.

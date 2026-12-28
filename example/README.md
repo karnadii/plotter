@@ -29,5 +29,5 @@ Search by title or description, or choose a category to narrow the results.
 From the example directory, run `flutter build web --release --wasm --base-href /plotter/`
 for a project site hosted under `/plotter/`.
 
-CI checks the package and builds the gallery. Deploying to GitHub Pages requires a
-manual **CI** run from `main` with **Publish the demo** selected. Only `build/web` goes to Pages.
+CI checks the package and builds the gallery. Every push to `main` that passes updates
+the [live demo](https://karnadii.github.io/plotter/). Only `build/web` goes to Pages.
