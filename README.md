@@ -4,6 +4,8 @@ Interactive graphs for Flutter. Give it a formula, an equation, a shape or data,
 people can move around in it, zoom, read values and drag points, as in a graphing
 calculator.
 
+**[Try the demo in your browser](https://karnadii.github.io/plotter/)**
+
 | | |
 |---|---|
 | ![Two curves with the area between them](screenshots/functions.png) | ![A triangle with its circumcircle and an angle](screenshots/shapes.png) |
