@@ -2,7 +2,7 @@ name: plotter
 description: >-
   Interactive graphs of formulas, equations, shapes and data, like a graphing
   calculator: move, zoom, read values, drag points and export a PNG.
-version: 1.0.0-rc.1
+version: 1.0.0-rc.2
 homepage: https://github.com/karnadii/plotter
 repository: https://github.com/karnadii/plotter
 issue_tracker: https://github.com/karnadii/plotter/issues

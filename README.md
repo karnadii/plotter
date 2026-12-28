@@ -40,7 +40,7 @@ That is the whole widget. It reads formulas itself and depends on `equatable` al
 
 ```yaml
 dependencies:
-  plotter: ^1.0.0-rc.1
+  plotter: ^1.0.0-rc.2
 ```
 
 Requires Flutter 3.47+ (Dart 3.13+).

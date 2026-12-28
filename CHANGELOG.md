@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-rc.2
+
+- Migrated Material and Cupertino imports to `material_ui` and `cupertino_ui`, clearing Flutter 3.50 deprecation warnings.
+- Updated the development toolchain and CI to Flutter 3.50.2; the analyzer now fails on info-level issues.
+
 ## 1.0.0-rc.1
 
 First release candidate for Plotter.

@@ -6,7 +6,7 @@ Add `plotter` to `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  plotter: ^1.0.0-rc.1
+  plotter: ^1.0.0-rc.2
 ```
 
 Then `flutter pub get`.
