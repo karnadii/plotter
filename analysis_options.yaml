@@ -1,0 +1,28 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    public_member_api_docs: warning
+  exclude:
+    - build/**
+    - tool/api_snapshot/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+
+linter:
+  rules:
+    public_member_api_docs: true
+    # At language version 3.13 the analyzer reports this rule on named
+    # parameters that back a private field — `{int maxEntries}` assigned
+    # to `_maxEntries`. Its suggested fix renames those named parameters
+    # to private names (`this._maxEntries`), which is an API change for
+    # the exported `PlotRenderContext`; the other way to satisfy it is
+    # primary-constructor syntax, which is experiment-only source a
+    # consumer without the `primary-constructors` experiment cannot
+    # compile. Keeping the rule disabled avoids forcing a breaking
+    # rename or an experimental syntax requirement.
+    prefer_initializing_formals: false

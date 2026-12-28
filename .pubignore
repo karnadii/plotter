@@ -1,0 +1,20 @@
+# What people who use the package don't need. This file replaces .gitignore when
+# the package is published, so it names what git ignores too.
+.dart_tool/
+.idea/
+.vscode/
+build/
+coverage/
+doc/api/
+pubspec.lock
+.flutter-plugins-dependencies
+*.iml
+*.log
+
+/.github/
+/.metadata
+/.tool-versions
+/benchmark/
+/example/test/
+/test/
+/tool/

@@ -1,0 +1,1925 @@
+final class AnchoredPosition extends PlotOverlayPosition
+  final AlignmentGeometry alignment
+  final EdgeInsets margin
+  const AnchoredPosition({required AlignmentGeometry alignment, EdgeInsets margin = const EdgeInsets.all(8)})
+  List<Object?> get props
+final class AngleSeries extends ShapeSeries
+  AngleSeries copyWith({PlotPoint? point1, PlotPoint? vertex, PlotPoint? point2, String? radius, bool? showArms, AngleUnit? measure, bool clearMeasure = false, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final AngleUnit? measure
+  AngleSeries({required PlotPoint point1, required PlotPoint vertex, required PlotPoint point2, String radius = '0.5', bool showArms = true, AngleUnit? measure, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final PlotPoint point1
+  final PlotPoint point2
+  List<Object?> get props
+  final String radius
+  final bool showArms
+  AngleSeries transformedBy(PlotTransform transform, {Object? id})
+  final PlotPoint vertex
+enum AngleUnit
+  static const AngleUnit degrees
+  static const AngleUnit degreesMinutesSeconds
+  const AngleUnit()
+  static const AngleUnit radians
+final class AnimatedParameter extends Equatable
+  final double? initial
+  final double max
+  final double min
+  final String name
+  const AnimatedParameter({required String name, required double min, required double max, double? initial, double phaseOffset = 0, bool reverse = false})
+  final double phaseOffset
+  List<Object?> get props
+  final bool reverse
+abstract final class AnnotationPaintGuards
+  static Rect? claimRect(List<Rect> placed, Rect candidate, double pad)
+  static bool isPlottable(double x, double y, ScaleSpec scale)
+  AnnotationPaintGuards()
+typedef AnnotationPainter<in T extends PlotAnnotation> = void Function(Canvas, PlotRenderContext, T)
+final class ArcSeries extends ShapeSeries
+  final PlotPoint center
+  ArcSeries copyWith({PlotPoint? center, String? radius, String? startAngle, String? endAngle, bool? filled, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final String endAngle
+  final bool filled
+  ArcSeries({required PlotPoint center, required String radius, required String startAngle, required String endAngle, bool filled = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final String radius
+  final String startAngle
+  ArcSeries transformedBy(PlotTransform transform, {Object? id})
+enum ArrowDirection
+  static const ArrowDirection both
+  const ArrowDirection()
+  static const ArrowDirection none
+  static const ArrowDirection positive
+enum ArrowHeadStyle
+  static const ArrowHeadStyle chevron
+  const ArrowHeadStyle()
+  static const ArrowHeadStyle triangle
+class AxisChromeRenderer extends ChromeRenderer
+  const AxisChromeRenderer()
+  void render(Canvas canvas, PlotRenderContext context)
+final class AxisSpan extends Equatable
+  double at(double fraction)
+  AxisSpan inflate(double fraction)
+  final double max
+  final double min
+  const AxisSpan(double min, double max, {ScaleType scale = ScaleType.linear})
+  List<Object?> get props
+  final ScaleType scale
+enum AxisSpineExtent
+  static const AxisSpineExtent full
+  const AxisSpineExtent()
+  static const AxisSpineExtent positive
+final class AxisStyle extends Equatable
+  final ArrowHeadStyle arrowHead
+  final ArrowDirection arrows
+  final Color? color
+  AxisStyle copyWith({bool? showSpine, bool? showTickLabels, ArrowDirection? arrows, double? step, bool clearStep = false, String? title, bool clearTitle = false, TextStyle? titleStyle, bool clearTitleStyle = false, TextStyle? tickLabelStyle, bool clearTickLabelStyle = false, Color? color, bool clearColor = false, bool? usePiLabels, PlotLineStyle? lineStyle, AxisSpineExtent? spineExtent, ArrowHeadStyle? arrowHead, bool? showMinorTicks})
+  static const AxisStyle hidden
+  final PlotLineStyle lineStyle
+  const AxisStyle({bool showSpine = true, bool showTickLabels = true, ArrowDirection arrows = ArrowDirection.none, double? step, String? title, TextStyle? titleStyle, TextStyle? tickLabelStyle, Color? color, bool usePiLabels = false, PlotLineStyle lineStyle = PlotLineStyle.solid, AxisSpineExtent spineExtent = AxisSpineExtent.full, ArrowHeadStyle arrowHead = ArrowHeadStyle.triangle, bool showMinorTicks = false})
+  static const AxisStyle noLabels
+  List<Object?> get props
+  final bool showMinorTicks
+  final bool showSpine
+  final bool showTickLabels
+  final AxisSpineExtent spineExtent
+  final double? step
+  final TextStyle? tickLabelStyle
+  final String? title
+  final TextStyle? titleStyle
+  final bool usePiLabels
+enum AxisType
+  static const AxisType dateTime
+  const AxisType()
+  static const AxisType numerical
+final class BarChartItem extends Equatable
+  factory BarChartItem.checked({required double position, required double length})
+  final double length
+  const BarChartItem({required double position, required double length})
+  final double position
+  List<Object?> get props
+final class BarChartSeries extends PlotSeries
+  final double barWidth
+  final List<BarChartItem> bars
+  BarChartSeries copyWith({List<BarChartItem>? bars, bool? vertical, double? barWidth, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  BarChartSeries({required List<BarChartItem> bars, bool vertical = true, double barWidth = 0.8, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final bool vertical
+final class BatchCurveResult extends Equatable
+  final SampledCurve curve
+  final PlotFrameDiagnostic? diagnostic
+  const BatchCurveResult(SampledCurve curve, {PlotFrameDiagnostic? diagnostic})
+  List<Object?> get props
+final class BatchEvaluationFailure extends BatchEvaluationResult
+  final PlotFrameDiagnostic diagnostic
+  const BatchEvaluationFailure(PlotFrameDiagnostic diagnostic, [List<double> values = const []])
+  List<Object?> get props
+  final List<double> values
+final class BatchEvaluationPartial extends BatchEvaluationResult
+  final PlotFrameDiagnostic diagnostic
+  const BatchEvaluationPartial(List<double> values, PlotFrameDiagnostic diagnostic)
+  List<Object?> get props
+  final List<double> values
+sealed class BatchEvaluationResult extends Equatable
+  abstract PlotFrameDiagnostic? get diagnostic
+  const BatchEvaluationResult()
+  abstract List<double> get values
+final class BatchEvaluationSuccess extends BatchEvaluationResult
+  PlotFrameDiagnostic? get diagnostic
+  const BatchEvaluationSuccess(List<double> values)
+  List<Object?> get props
+  final List<double> values
+final class BatchGridResult<T extends SampledSeries> extends Equatable
+  final PlotFrameDiagnostic? diagnostic
+  const BatchGridResult<T>(T series, {PlotFrameDiagnostic? diagnostic})
+  List<Object?> get props
+  final T series
+abstract final class BatchSampling
+  BatchSampling()
+  static Future<BatchCurveResult> sampleFunctionAsync({required PlotRenderContext ctx, required FunctionSeries series, required PlotParameters parameters, required Future<BatchEvaluationResult> Function(String, List<double>) evalBatch, int? sampleCount, bool buildPois = true})
+  static BatchCurveResult sampleFunctionSync({required PlotRenderContext ctx, required FunctionSeries series, required PlotParameters parameters, required BatchEvaluationResult Function(String, List<double>) evalBatch, int? sampleCount, bool buildPois = true})
+  static Future<BatchGridResult<SampledHeatmapSeries>> sampleHeatmapAsync({required PlotRenderContext ctx, required HeatmapSeries series, required PlotParameters parameters, required Future<BatchEvaluationResult> Function(String, List<double>, Map<String, double>) evalGrid, double stepScale = 1})
+  static BatchGridResult<SampledHeatmapSeries> sampleHeatmapSync({required PlotRenderContext ctx, required HeatmapSeries series, required PlotParameters parameters, required BatchEvaluationResult Function(String, List<double>, Map<String, double>) evalGrid, double stepScale = 1})
+  static Future<BatchCurveResult> sampleParametricAsync({required PlotRenderContext ctx, required ParametricSeries series, PlotParameters parameters = PlotParameters.empty, int? sampleCount, required Future<BatchEvaluationResult> Function(String, List<double>) evalBatch})
+  static BatchCurveResult sampleParametricSync({required PlotRenderContext ctx, required ParametricSeries series, PlotParameters parameters = PlotParameters.empty, int? sampleCount, required BatchEvaluationResult Function(String, List<double>) evalBatch})
+  static Future<BatchCurveResult> samplePolarAsync({required PlotRenderContext ctx, required PolarSeries series, PlotParameters parameters = PlotParameters.empty, int? sampleCount, required Future<BatchEvaluationResult> Function(String, List<double>) evalBatch})
+  static BatchCurveResult samplePolarSync({required PlotRenderContext ctx, required PolarSeries series, PlotParameters parameters = PlotParameters.empty, int? sampleCount, required BatchEvaluationResult Function(String, List<double>) evalBatch})
+  static Future<BatchGridResult<SampledSlopeFieldSeries>> sampleSlopeFieldAsync({required PlotRenderContext ctx, required SlopeFieldSeries series, required PlotParameters parameters, required Future<BatchEvaluationResult> Function(String, List<double>, Map<String, double>) evalGrid, int? maxTrajectoryEvals})
+  static BatchGridResult<SampledSlopeFieldSeries> sampleSlopeFieldSync({required PlotRenderContext ctx, required SlopeFieldSeries series, required PlotParameters parameters, required BatchEvaluationResult Function(String, List<double>, Map<String, double>) evalGrid})
+  static Future<BatchGridResult<SampledVectorFieldSeries>> sampleVectorFieldAsync({required PlotRenderContext ctx, required VectorFieldSeries series, required PlotParameters parameters, required Future<BatchEvaluationResult> Function(String, List<double>, Map<String, double>) evalGrid})
+  static BatchGridResult<SampledVectorFieldSeries> sampleVectorFieldSync({required PlotRenderContext ctx, required VectorFieldSeries series, required PlotParameters parameters, required BatchEvaluationResult Function(String, List<double>, Map<String, double>) evalGrid})
+final class BezierSeries extends ShapeSeries
+  BezierSeries copyWith({List<PlotPoint>? points, int? degree, bool? filled, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final int degree
+  final bool filled
+  BezierSeries({required List<PlotPoint> points, int degree = 3, bool filled = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final List<PlotPoint> points
+  List<Object?> get props
+  BezierSeries transformedBy(PlotTransform transform, {Object? id})
+final class BoxPlotItem extends Equatable
+  factory BoxPlotItem.checked({required double position, required double min, required double q1, required double median, required double q3, required double max, List<double> outliers = const []})
+  final double max
+  final double median
+  final double min
+  const BoxPlotItem({required double position, required double min, required double q1, required double median, required double q3, required double max, List<double> outliers = const []})
+  final List<double> outliers
+  final double position
+  List<Object?> get props
+  final double q1
+  final double q3
+final class BoxPlotSeries extends PlotSeries
+  final double boxWidth
+  final List<BoxPlotItem> boxes
+  BoxPlotSeries copyWith({List<BoxPlotItem>? boxes, bool? vertical, double? boxWidth, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  factory BoxPlotSeries.fromData({required List<({double position, List<double> values})> entries, bool includeOutliers = true, bool vertical = true, double boxWidth = 0.5, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  BoxPlotSeries({required List<BoxPlotItem> boxes, bool vertical = true, double boxWidth = 0.5, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final bool vertical
+final class CartesianGrid extends PlotGrid
+  final Color? color
+  CartesianGrid copyWith({Color? color, bool clearColor = false, double? lineWidth, PlotLineStyle? lineStyle, bool? showMinor, int? minorSubdivisions, bool clearMinorSubdivisions = false, Color? minorColor, bool clearMinorColor = false, double? minorLineWidth, bool? showSubMinor, Color? subMinorColor, bool clearSubMinorColor = false, double? subMinorLineWidth})
+  static const CartesianGrid detailed
+  final PlotLineStyle lineStyle
+  final double lineWidth
+  static const CartesianGrid majorOnly
+  final Color? minorColor
+  final double minorLineWidth
+  final int? minorSubdivisions
+  const CartesianGrid({Color? color, double lineWidth = 1.0, PlotLineStyle lineStyle = PlotLineStyle.solid, bool showMinor = true, int? minorSubdivisions, Color? minorColor, double minorLineWidth = 0.75, bool showSubMinor = false, Color? subMinorColor, double subMinorLineWidth = 0.5})
+  List<Object?> get props
+  final bool showMinor
+  final bool showSubMinor
+  final Color? subMinorColor
+  final double subMinorLineWidth
+enum ChromeLayer
+  static const ChromeLayer axes
+  static const ChromeLayer grid
+  static const ChromeLayer labels
+  const ChromeLayer()
+abstract class ChromeRenderer
+  const ChromeRenderer()
+  abstract void render(Canvas canvas, PlotRenderContext context)
+final class CircleSeries extends ShapeSeries
+  final PlotPoint center
+  CircleSeries copyWith({PlotPoint? center, String? radius, bool? filled, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final bool filled
+  CircleSeries({required PlotPoint center, required String radius, bool filled = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final String radius
+  CircleSeries transformedBy(PlotTransform transform, {Object? id})
+final class ComplexPointSeries extends PlotSeries
+  ComplexPointSeries copyWith({List<String>? realExpressions, List<String>? imaginaryExpressions, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  ComplexPointSeries.family({required List<String> realExpressions, required List<String> imaginaryExpressions, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final List<String> imaginaryExpressions
+  ComplexPointSeries({required String realExpression, required String imaginaryExpression, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final List<String> realExpressions
+final class ConicSeries extends ShapeSeries
+  final String a
+  final String b
+  final String c
+  ConicSeries copyWith({String? a, String? b, String? c, String? d, String? e, String? f, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final String d
+  final String e
+  final String f
+  ConicSeries({String a = '0', String b = '0', String c = '0', String d = '0', String e = '0', String f = '0', bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  factory ConicSeries.of(PlotConic conic, {bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  ConicSeries transformedBy(PlotTransform transform, {Object? id})
+final class ContourSeries extends PlotSeries
+  ContourSeries copyWith({String? expression, List<double>? levels, bool clearLevels = false, List<Color>? levelColors, bool clearLevelColors = false, bool? filled, double? fillOpacity, bool? labeled, TextStyle? labelStyle, bool clearLabelStyle = false, int? resolution, bool clearResolution = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  final String expression
+  final double fillOpacity
+  final bool filled
+  final TextStyle? labelStyle
+  final bool labeled
+  final List<Color>? levelColors
+  final List<double>? levels
+  static const int maxResolution
+  static const int minResolution
+  ContourSeries({required String expression, List<double>? levels, List<Color>? levelColors, bool filled = false, double fillOpacity = 0.5, bool labeled = false, TextStyle? labelStyle, int? resolution, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final int? resolution
+final class ControlDockStyle extends Equatable
+  final Color backgroundColor
+  final Color borderColor
+  final double borderRadius
+  final double borderWidth
+  final double buttonBorderRadius
+  final double? buttonSize
+  final double buttonSpacing
+  ControlDockStyle copyWith({Color? backgroundColor, Color? borderColor, Color? iconColor, Color? disabledIconColor, Color? hoverColor, EdgeInsets? padding, double? borderWidth, double? borderRadius, double? dividerWidth, double? dividerHeight, EdgeInsets? dividerPadding, double? buttonSpacing, double? buttonSize, bool clearButtonSize = false, double? buttonBorderRadius, double? iconSize, bool clearIconSize = false, Duration? hoverDuration, Duration? tooltipDuration, PlotOverlayPosition? position, double? opacity})
+  final Color disabledIconColor
+  final double dividerHeight
+  final EdgeInsets dividerPadding
+  final double dividerWidth
+  final Color hoverColor
+  final Duration hoverDuration
+  final Color iconColor
+  final double? iconSize
+  const ControlDockStyle({Color backgroundColor = Colors.white, Color borderColor = NeutralPalette.shade200, Color iconColor = NeutralPalette.shade900, Color disabledIconColor = NeutralPalette.shade400, Color hoverColor = NeutralPalette.shade100, EdgeInsets padding = const EdgeInsets.all(3), double borderWidth = 1.0, double borderRadius = 8, double dividerWidth = 22, double dividerHeight = 1, EdgeInsets dividerPadding = const EdgeInsets.symmetric(vertical: 3, horizontal: 2), double buttonSpacing = 2, double? buttonSize, double buttonBorderRadius = 6, double? iconSize, Duration hoverDuration = const Duration(milliseconds: 120), Duration tooltipDuration = const Duration(milliseconds: 500), PlotOverlayPosition position = const PlotOverlayPosition.anchored(alignment: Alignment.topRight), double opacity = 1.0})
+  final double opacity
+  final EdgeInsets padding
+  final PlotOverlayPosition position
+  List<Object?> get props
+  final Duration tooltipDuration
+final class CoordinateReadoutStyle extends Equatable
+  final Color backgroundColor
+  final Color borderColor
+  final double borderRadius
+  final double borderWidth
+  CoordinateReadoutStyle copyWith({bool? showReadout, Color? backgroundColor, Color? borderColor, double? borderWidth, double? borderRadius, double? opacity, EdgeInsets? padding, double? itemSpacing, double? labelValueSpacing, TextStyle? labelStyle, bool clearLabelStyle = false, TextStyle? valueStyle, bool clearValueStyle = false, PlotOverlayPosition? position})
+  static const CoordinateReadoutStyle hidden
+  final double itemSpacing
+  final TextStyle? labelStyle
+  final double labelValueSpacing
+  const CoordinateReadoutStyle({bool showReadout = true, Color backgroundColor = Colors.white, Color borderColor = NeutralPalette.shade200, double borderWidth = 1.0, double borderRadius = 8, double opacity = 0.96, EdgeInsets padding = const EdgeInsets.symmetric(horizontal: 10, vertical: 6), double itemSpacing = 10, double labelValueSpacing = 5, TextStyle? labelStyle, TextStyle? valueStyle, PlotOverlayPosition position = const PlotOverlayPosition.anchored(alignment: Alignment.bottomLeft)})
+  final double opacity
+  final EdgeInsets padding
+  final PlotOverlayPosition position
+  List<Object?> get props
+  final bool showReadout
+  final TextStyle? valueStyle
+final class CrosshairStyle extends Equatable
+  final Color color
+  CrosshairStyle copyWith({Color? color, Color? snapStrokeColor, double? lineWidth, List<double>? dashPattern, bool clearDashPattern = false})
+  final List<double>? dashPattern
+  final double lineWidth
+  const CrosshairStyle({Color color = const Color(0x9E9E9E9E), Color snapStrokeColor = Colors.white, double lineWidth = 1.0, List<double>? dashPattern})
+  List<Object?> get props
+  final Color snapStrokeColor
+final class DataSeries extends PlotSeries
+  final bool closed
+  DataSeries copyWith({List<Offset>? data, bool? showPoints, bool? showLines, bool? filled, bool? closed, DataSeriesTransform? transform, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible})
+  final List<Offset> data
+  final String? domainPredicate
+  final bool filled
+  DataSeries({required List<Offset> data, bool showPoints = true, bool showLines = false, bool filled = false, bool closed = false, DataSeriesTransform transform = const DataSeriesTransform(), String? domainPredicate, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final bool showLines
+  final bool showPoints
+  final DataSeriesTransform transform
+  DataSeries transformedBy(PlotTransform transform, {Object? id})
+final class DataSeriesTransform extends Equatable
+  Offset apply(Offset point)
+  List<Offset> applyAll(List<Offset> points)
+  bool get isIdentity
+  const DataSeriesTransform({Offset origin = Offset.zero, Offset translation = Offset.zero, double rotation = 0, Offset scale = const Offset(1, 1)})
+  final Offset origin
+  List<Object?> get props
+  final double rotation
+  final Offset scale
+  final Offset translation
+enum DateTickUnit
+  static const DateTickUnit day
+  static const DateTickUnit hour
+  static const DateTickUnit millisecond
+  final int milliseconds
+  static const DateTickUnit minute
+  static const DateTickUnit month
+  const DateTickUnit(int milliseconds)
+  static const DateTickUnit second
+  static const DateTickUnit year
+final class DotGrid extends PlotGrid
+  final Color? color
+  DotGrid copyWith({Color? color, bool clearColor = false, double? dotRadius})
+  final double dotRadius
+  const DotGrid({Color? color, double dotRadius = 1.5})
+  List<Object?> get props
+final class DotPlotItem extends Equatable
+  const DotPlotItem({required double value, required int stack})
+  List<Object?> get props
+  final int stack
+  final double value
+final class DotPlotSeries extends PlotSeries
+  DotPlotSeries copyWith({List<DotPlotItem>? dots, double? stackSpacing, double? radius, bool clearRadius = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final List<DotPlotItem> dots
+  factory DotPlotSeries.fromValues(List<double> values, {required double min, required double max, int binCount = 20, double stackSpacing = 0.08, double? radius, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  DotPlotSeries({required List<DotPlotItem> dots, double stackSpacing = 0.08, double? radius, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final double? radius
+  final double stackSpacing
+enum DragMode
+  static const DragMode alongSeries
+  static const DragMode free
+  static const DragMode horizontal
+  const DragMode()
+  static const DragMode vertical
+enum DragSnapMode
+  static const DragSnapMode automatic
+  static const DragSnapMode lockToGrid
+  const DragSnapMode()
+  static const DragSnapMode off
+  static const DragSnapMode snapToGrid
+final class DraggablePoint extends Equatable
+  final Color? color
+  DraggablePoint copyWith({String? xParam, String? yParam, Color? color, bool clearColor = false, double? radius, DragMode? dragMode, DragSnapMode? snapMode, bool? snapToMinorGrid, Object? seriesId, bool clearSeriesId = false, LabelAnchor? labelAnchor, String? label, bool clearLabel = false})
+  final DragMode dragMode
+  final String? label
+  final LabelAnchor labelAnchor
+  const DraggablePoint({required String xParam, required String yParam, Color? color, double radius = 10.0, DragMode dragMode = DragMode.free, DragSnapMode snapMode = DragSnapMode.off, bool snapToMinorGrid = false, Object? seriesId, LabelAnchor labelAnchor = LabelAnchor.above, String? label})
+  List<Object?> get props
+  final double radius
+  final Object? seriesId
+  final DragSnapMode snapMode
+  final bool snapToMinorGrid
+  final String xParam
+  final String yParam
+final class EllipseSeries extends ShapeSeries
+  final PlotPoint center
+  EllipseSeries copyWith({PlotPoint? center, String? radiusX, String? radiusY, String? rotation, bool? filled, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final bool filled
+  EllipseSeries({required PlotPoint center, required String radiusX, required String radiusY, String rotation = '0', bool filled = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final String radiusX
+  final String radiusY
+  final String rotation
+  EllipseSeries transformedBy(PlotTransform transform, {Object? id})
+sealed class ExpressionCheck
+  const ExpressionCheck()
+abstract class ExpressionParser
+  static final ValueListenable<bool> alwaysReady
+  int get cacheGeneration
+  static ({ImplicitOperator operator, bool operatorExplicit, String rewrittenExpression}) defaultImplicitInference(String expression)
+  abstract double evaluate(String expression, double x, [Map<String, double> parameters = const {}])
+  List<double> evaluateMany(String expression, List<double> xs, [Map<String, double> parameters = const {}])
+  static List<String> expandListComprehension(String expression)
+  ExpressionCheck? inspect(String expression)
+  bool get isReady
+  static const int maxListComprehensionElements
+  const ExpressionParser()
+  ValueListenable<bool> get readySignal
+  ({ImplicitOperator operator, bool operatorExplicit, String rewrittenExpression}) resolveImplicit(String expression)
+final class FollowingPosition extends PlotOverlayPosition
+  final EdgeInsets margin
+  const FollowingPosition({EdgeInsets margin = EdgeInsets.zero})
+  List<Object?> get props
+final class FrequencyPolygonPoint extends Equatable
+  factory FrequencyPolygonPoint.checked({required double x, required double y})
+  const FrequencyPolygonPoint({required double x, required double y})
+  List<Object?> get props
+  final double x
+  final double y
+final class FrequencyPolygonSeries extends PlotSeries
+  final double baseline
+  final bool closeAtBaseline
+  FrequencyPolygonSeries copyWith({List<FrequencyPolygonPoint>? points, bool? closeAtBaseline, double? baseline, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  FrequencyPolygonSeries({required List<FrequencyPolygonPoint> points, bool closeAtBaseline = true, double baseline = 0.0, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final List<FrequencyPolygonPoint> points
+  List<Object?> get props
+final class FunctionSeries extends PlotSeries
+  final PlotAreaFill? areaFill
+  FunctionSeries copyWith({List<String>? expressions, String? xMin, bool clearXMin = false, String? xMax, bool clearXMax = false, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible, String? variable, PlotAreaFill? areaFill, bool clearAreaFill = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend})
+  String? defaultLabel(int index)
+  final String? domainPredicate
+  final List<String> expressions
+  FunctionSeries.family({required List<String> expressions, String? xMin, String? xMax, String? domainPredicate, Object? id, bool visible = true, String variable = 'x', String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, PlotAreaFill? areaFill})
+  factory FunctionSeries.fromSampledValues(Iterable<Offset> values, {String variable = 'x', String? domainPredicate, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true, PlotAreaFill? areaFill})
+  FunctionSeries({required String expression, String? xMin, String? xMax, String? domainPredicate, Object? id, bool visible = true, String variable = 'x', String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, PlotAreaFill? areaFill})
+  List<Object?> get props
+  final String variable
+  final String? xMax
+  final String? xMin
+class GridChromeRenderer extends ChromeRenderer
+  const GridChromeRenderer()
+  void render(Canvas canvas, PlotRenderContext context)
+final class HeatmapSeries extends PlotSeries
+  final List<Color>? colors
+  HeatmapSeries copyWith({String? expression, int? resolution, bool clearResolution = false, double? minZ, bool clearMinZ = false, double? maxZ, bool clearMaxZ = false, List<Color>? colors, bool clearColors = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  final String expression
+  static const int maxResolution
+  final double? maxZ
+  final double? minZ
+  HeatmapSeries({required String expression, int? resolution, double? minZ, double? maxZ, List<Color>? colors, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final int? resolution
+final class HelpOverlayStyle extends Equatable
+  final Color backgroundColor
+  final Color barrierColor
+  final Color borderColor
+  final double borderRadius
+  final double borderWidth
+  final Color closeButtonColor
+  final double closeIconSize
+  HelpOverlayStyle copyWith({Color? barrierColor, Color? backgroundColor, Color? borderColor, Color? headerIconColor, Color? closeButtonColor, Color? keyCapBackgroundColor, Color? keyCapBorderColor, Color? keyCapTextColor, Color? textColor, EdgeInsets? margin, EdgeInsets? padding, double? borderWidth, double? borderRadius, double? headerIconSize, double? closeIconSize, double? titleFontSize, double? sectionTitleFontSize, double? descriptionFontSize, double? keyFontSize, EdgeInsets? keyCapPadding, double? keyCapBorderWidth, double? keyCapBorderRadius, double? dividerHeight, double? dividerThickness, Color? dividerColor, bool clearDividerColor = false, double? rowHorizontalPadding, double? rowVerticalPadding, PlotOverlayPosition? position})
+  final double descriptionFontSize
+  final Color? dividerColor
+  final double dividerHeight
+  final double dividerThickness
+  final Color headerIconColor
+  final double headerIconSize
+  final Color keyCapBackgroundColor
+  final Color keyCapBorderColor
+  final double keyCapBorderRadius
+  final double keyCapBorderWidth
+  final EdgeInsets keyCapPadding
+  final Color keyCapTextColor
+  final double keyFontSize
+  final EdgeInsets margin
+  const HelpOverlayStyle({Color barrierColor = const Color(0x40000000), Color backgroundColor = Colors.white, Color borderColor = NeutralPalette.shade200, Color headerIconColor = NeutralPalette.shade500, Color closeButtonColor = NeutralPalette.shade500, Color keyCapBackgroundColor = NeutralPalette.shade100, Color keyCapBorderColor = NeutralPalette.shade200, Color keyCapTextColor = NeutralPalette.shade950, Color textColor = NeutralPalette.shade950, EdgeInsets margin = const EdgeInsets.all(24), EdgeInsets padding = const EdgeInsets.all(16), double borderWidth = 1.0, double borderRadius = 12, double headerIconSize = 16, double closeIconSize = 16, double titleFontSize = 14, double sectionTitleFontSize = 13, double descriptionFontSize = 12, double keyFontSize = 12, EdgeInsets keyCapPadding = const EdgeInsets.symmetric(horizontal: 6, vertical: 2), double keyCapBorderWidth = 1.0, double keyCapBorderRadius = 5, double dividerHeight = 8, double dividerThickness = 1.0, Color? dividerColor, double rowHorizontalPadding = 4, double rowVerticalPadding = 4, PlotOverlayPosition position = const PlotOverlayPosition.anchored(alignment: Alignment.center)})
+  final EdgeInsets padding
+  final PlotOverlayPosition position
+  List<Object?> get props
+  final double rowHorizontalPadding
+  final double rowVerticalPadding
+  final double sectionTitleFontSize
+  final Color textColor
+  final double titleFontSize
+final class HistogramItem extends Equatable
+  factory HistogramItem.checked({required double min, required double max, required double height})
+  final double height
+  final double max
+  final double min
+  const HistogramItem({required double min, required double max, required double height})
+  List<Object?> get props
+final class HistogramSeries extends PlotSeries
+  final List<HistogramItem> bins
+  HistogramSeries copyWith({List<HistogramItem>? bins, bool? vertical, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  HistogramSeries({required List<HistogramItem> bins, bool vertical = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final bool vertical
+final class HorizontalLineAnnotation extends PlotAnnotation
+  HorizontalLineAnnotation copyWith({double? y, String? label, bool clearLabel = false, TextStyle? labelStyle, bool clearLabelStyle = false, Color? color, bool clearColor = false, double? lineWidth, bool clearLineWidth = false, List<double>? dashPattern, bool clearDashPattern = false})
+  final List<double>? dashPattern
+  final String? label
+  final TextStyle? labelStyle
+  final double? lineWidth
+  const HorizontalLineAnnotation({required double y, String? label, TextStyle? labelStyle, Color? color, double? lineWidth, List<double>? dashPattern})
+  List<Object?> get props
+  final double y
+final class ImageSeries extends PlotSeries
+  final PlotPoint center
+  ImageSeries copyWith({Image? image, bool clearImage = false, PlotPoint? center, double? width, double? height, double? opacity, double? rotation, bool? interactive, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final double height
+  final Image? image
+  final bool interactive
+  ImageSeries({Image? image, required PlotPoint center, required double width, required double height, double opacity = 1.0, double rotation = 0.0, bool interactive = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final double opacity
+  List<Object?> get props
+  final double rotation
+  ImageSeries transformedBy(PlotTransform transform, {Object? id})
+  final double width
+enum ImplicitOperator
+  static const ImplicitOperator equals
+  static const ImplicitOperator greater
+  static const ImplicitOperator greaterEqual
+  bool get isStrict
+  static const ImplicitOperator less
+  static const ImplicitOperator lessEqual
+  const ImplicitOperator()
+  String get symbol
+typedef ImplicitResolution = ({ImplicitOperator operator, bool operatorExplicit, String rewrittenExpression})
+final class ImplicitSeries extends PlotSeries
+  ImplicitSeries copyWith({String? expression, bool clearExpression = false, String? lhsExpression, bool clearLhsExpression = false, String? rhsExpression, bool clearRhsExpression = false, ImplicitOperator? operator, bool clearOperator = false, int? resolution, bool clearResolution = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String? defaultLabel(int index)
+  final String? expression
+  final String? lhsExpression
+  static const int maxResolution
+  static const int minResolution
+  ImplicitSeries({String? expression, String? lhsExpression, String? rhsExpression, ImplicitOperator? operator, int? resolution, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final ImplicitOperator? operator
+  List<Object?> get props
+  final int? resolution
+  final String? rhsExpression
+final class InvalidExpression extends ExpressionCheck
+  final String message
+  const InvalidExpression(String message, {int? offset})
+  final int? offset
+  String toString()
+final class IsometricGrid extends PlotGrid
+  final double angle
+  final Color? color
+  IsometricGrid copyWith({Color? color, bool clearColor = false, double? lineWidth, PlotLineStyle? lineStyle, bool? showMinor, int? minorSubdivisions, bool clearMinorSubdivisions = false, Color? minorColor, bool clearMinorColor = false, double? minorLineWidth, double? spacing, bool clearSpacing = false, double? angle})
+  final PlotLineStyle lineStyle
+  final double lineWidth
+  final Color? minorColor
+  final double minorLineWidth
+  final int? minorSubdivisions
+  const IsometricGrid({Color? color, double lineWidth = 1.0, PlotLineStyle lineStyle = PlotLineStyle.solid, bool showMinor = true, int? minorSubdivisions, Color? minorColor, double minorLineWidth = 0.75, double? spacing, double angle = math.pi / 6})
+  List<Object?> get props
+  final bool showMinor
+  final double? spacing
+enum LabelAnchor
+  static const LabelAnchor above
+  static const LabelAnchor below
+  static const LabelAnchor left
+  const LabelAnchor()
+  static const LabelAnchor right
+class LabelChromeRenderer extends ChromeRenderer
+  const LabelChromeRenderer()
+  void render(Canvas canvas, PlotRenderContext context)
+final class LadderNiceStepResolver extends NiceStepResolver
+  static const LadderNiceStepResolver decimal
+  final StepLadder ladder
+  const LadderNiceStepResolver(StepLadder ladder)
+  static const LadderNiceStepResolver pi
+  static const LadderNiceStepResolver piOverThree
+  List<Object?> get props
+  ResolvedStep resolve(double targetWorldStep)
+final class LatexAnnotation extends PlotAnnotation
+  LatexAnnotation copyWith({double? x, double? y, String? latex, Offset? offset, double? fontSize, Color? color, bool clearColor = false, Color? haloColor, bool clearHaloColor = false, double? haloWidth, double? rotation})
+  final double fontSize
+  final Color? haloColor
+  final double haloWidth
+  final String latex
+  const LatexAnnotation({required double x, required double y, required String latex, Offset offset = Offset.zero, double fontSize = 16, Color? color, Color? haloColor, double haloWidth = 3.0, double rotation = 0.0})
+  final Offset offset
+  List<Object?> get props
+  final double rotation
+  final double x
+  final double y
+typedef LatexBuilder = Widget Function(BuildContext, LatexAnnotation)
+typedef LegendLabelBuilder = Widget Function(BuildContext, PlotSeries, String)
+final class LegendStyle extends Equatable
+  final Color backgroundColor
+  final Color borderColor
+  final double borderRadius
+  final double borderWidth
+  LegendStyle copyWith({bool? showLegend, TextStyle? textStyle, bool clearTextStyle = false, EdgeInsets? padding, double? borderWidth, double? borderRadius, Color? backgroundColor, Color? borderColor, double? opacity, double? swatchSize, double? swatchBorderRadius, double? rowVerticalPadding, double? rowSpacing, double? labelValueSpacing, PlotOverlayPosition? position, Size? maxExtent, bool? showColorScale})
+  static const LegendStyle hidden
+  final double labelValueSpacing
+  final Size maxExtent
+  const LegendStyle({bool showLegend = true, TextStyle? textStyle, EdgeInsets padding = const EdgeInsets.symmetric(horizontal: 10, vertical: 8), double borderWidth = 1.0, double borderRadius = 8, Color backgroundColor = Colors.white, Color borderColor = NeutralPalette.shade200, double opacity = 0.96, double swatchSize = 10, double swatchBorderRadius = 3, double rowVerticalPadding = 3, double rowSpacing = 8, double labelValueSpacing = 4, PlotOverlayPosition position = const PlotOverlayPosition.anchored(alignment: Alignment.topLeft), Size maxExtent = const Size(0.6, 0.5), bool showColorScale = true})
+  final double opacity
+  final EdgeInsets padding
+  final PlotOverlayPosition position
+  List<Object?> get props
+  final double rowSpacing
+  final double rowVerticalPadding
+  final bool showColorScale
+  final bool showLegend
+  final double swatchBorderRadius
+  final double swatchSize
+  final TextStyle? textStyle
+final class LineSeries extends ShapeSeries
+  LineSeries copyWith({PlotPoint? point1, PlotPoint? point2, bool? showSlope, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  LineSeries({required PlotPoint point1, required PlotPoint point2, bool showSlope = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final PlotPoint point1
+  final PlotPoint point2
+  List<Object?> get props
+  final bool showSlope
+  LineSeries transformedBy(PlotTransform transform, {Object? id})
+class LinkedPanZoomGroup
+  void add(PlotController plot)
+  void dispose()
+  final bool linkPanX
+  final bool linkPanY
+  final bool linkZoom
+  Iterable<PlotController> get members
+  LinkedPanZoomGroup({bool linkZoom = true, bool linkPanX = true, bool linkPanY = false})
+  void remove(PlotController plot)
+class MathParser extends ExpressionParser
+  int get cacheGeneration
+  void clearFunctions()
+  void defineFunction(String name, {required String body, List<String> parameters = const ['x']})
+  double evaluate(String expression, double x, [Map<String, double> parameters = const {}])
+  List<double> evaluateMany(String expression, List<double> xs, [Map<String, double> parameters = const {}])
+  static List<String> get functionNames
+  ExpressionCheck inspect(String expression)
+  static const int maxExpressionLength
+  MathParser({int maxCachedExpressions = 200})
+  ({ImplicitOperator operator, bool operatorExplicit, String rewrittenExpression}) resolveImplicit(String expression)
+abstract class NiceStepResolver extends Equatable
+  const NiceStepResolver()
+  abstract ResolvedStep resolve(double targetWorldStep)
+final class NoGrid extends PlotGrid
+  const NoGrid()
+  List<Object?> get props
+final class NumberLineSeries extends PlotSeries
+  NumberLineSeries copyWith({String? min, bool clearMin = false, bool? minInclusive, String? max, bool clearMax = false, bool? maxInclusive, String? yLevel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  factory NumberLineSeries.fromBounds({double? min, double? max, bool minInclusive = false, bool maxInclusive = false, double yLevel = 0, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final String? max
+  final bool maxInclusive
+  final String? min
+  final bool minInclusive
+  NumberLineSeries({String? min, bool minInclusive = false, String? max, bool maxInclusive = false, String yLevel = '0', String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final String yLevel
+final class OpacityLayers extends Equatable
+  final double axis
+  double get compositeMajorAlpha
+  OpacityLayers copyWith({double? axis, double? major, double? minor, double? subMinor})
+  final double major
+  final double minor
+  const OpacityLayers({required double axis, required double major, required double minor, double subMinor = 0.52})
+  static const OpacityLayers opaque
+  List<Object?> get props
+  static const OpacityLayers standard
+  final double subMinor
+final class PanZoom extends Equatable
+  static PanZoom clamp(PanZoom panZoom, ResolvedConfig config)
+  PanZoom copyWith({double? zoom, double? panX, double? panY})
+  const PanZoom({double zoom = 1.0, double panX = 0.0, double panY = 0.0})
+  final double panX
+  final double panY
+  List<Object?> get props
+  final double zoom
+class ParameterAnimation extends StatefulWidget
+  final Animation<double> animation
+  final Widget Function(PlotParameters) builder
+  State<ParameterAnimation> createState()
+  const ParameterAnimation({Key? key, required Animation<double> animation, required List<AnimatedParameter> parameters, required Widget Function(PlotParameters) builder})
+  final List<AnimatedParameter> parameters
+final class ParametricSeries extends PlotSeries
+  ParametricSeries copyWith({List<String>? xExpressions, List<String>? yExpressions, String? tMin, String? tMax, String? variable, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend})
+  String defaultLabel(int index)
+  final String? domainPredicate
+  ParametricSeries.family({required List<String> xExpressions, required List<String> yExpressions, String tMin = '0', String tMax = '2 * pi', String variable = 't', String? domainPredicate, Object? id, bool visible = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true})
+  ParametricSeries({required String xExpression, required String yExpression, String tMin = '0', String tMax = '2 * pi', String variable = 't', String? domainPredicate, Object? id, bool visible = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true})
+  List<Object?> get props
+  final String tMax
+  final String tMin
+  final String variable
+  final List<String> xExpressions
+  final List<String> yExpressions
+final class PinchZoomOverlayStyle extends Equatable
+  final Color backgroundColor
+  final double borderRadius
+  PinchZoomOverlayStyle copyWith({Color? backgroundColor, Color? textColor, TextStyle? textStyle, bool clearTextStyle = false, EdgeInsets? padding, double? borderRadius, double? opacity, PlotOverlayPosition? position})
+  const PinchZoomOverlayStyle({Color backgroundColor = NeutralPalette.shade900, Color textColor = NeutralPalette.shade50, TextStyle? textStyle, EdgeInsets padding = const EdgeInsets.symmetric(horizontal: 10, vertical: 5), double borderRadius = 999, double opacity = 0.95, PlotOverlayPosition position = const PlotOverlayPosition.following()})
+  final double opacity
+  final EdgeInsets padding
+  final PlotOverlayPosition position
+  List<Object?> get props
+  final Color textColor
+  final TextStyle? textStyle
+class Plot extends StatefulWidget
+  final List<PlotAnnotation> annotations
+  final PlotChromeConfig chromeConfig
+  final PlotController? controller
+  State<Plot> createState()
+  final List<PlotDockItem>? dockItems
+  final List<DraggablePoint> draggablePoints
+  final PlotGrid grid
+  final PanZoom? initialPanZoom
+  final PlotInteraction? interaction
+  final Widget Function(BuildContext, LatexAnnotation)? latexBuilder
+  final Widget Function(BuildContext, PlotSeries, String)? legendLabelBuilder
+  Plot({Key? key, required PlotSpec spec, PlotController? controller, PanZoom? initialPanZoom, ViewportSpec? viewport, PlotInteraction? interaction, PlotGrid grid = const CartesianGrid(), AxisStyle xAxis = const AxisStyle(), AxisStyle yAxis = const AxisStyle(), SecondaryAxisSpec? rightYAxis, List<PlotAnnotation> annotations = const [], Widget Function(BuildContext, LatexAnnotation)? latexBuilder, Widget Function(BuildContext, PlotSeries, String)? legendLabelBuilder, Widget Function(BuildContext, TextSeries)? textSeriesBuilder, void Function(ImageSeries, Offset)? onImagePositionChanged, ScaleSpec? scale, PlotTheme? theme, PlotSampler? sampler, PlotParameters parameters = PlotParameters.empty, List<DraggablePoint> draggablePoints = const [], PlotTool? tool, List<PlotDockItem>? dockItems, List<PlotOverlay> overlays = const [], PlotChromeConfig chromeConfig = PlotChromeConfig.standard, PlotRenderers renderers = const PlotRenderers.empty()})
+  final void Function(ImageSeries, Offset)? onImagePositionChanged
+  final List<PlotOverlay> overlays
+  final PlotParameters parameters
+  final PlotRenderers renderers
+  final SecondaryAxisSpec? rightYAxis
+  final PlotSampler sampler
+  final ScaleSpec? scale
+  final PlotSpec spec
+  final Widget Function(BuildContext, TextSeries)? textSeriesBuilder
+  final PlotTheme? theme
+  final PlotTool? tool
+  final ViewportSpec? viewport
+  final AxisStyle xAxis
+  final AxisStyle yAxis
+abstract class PlotAnnotation extends Equatable
+  final Color? color
+  const PlotAnnotation({Color? color})
+  List<Object?> get props
+final class PlotAreaFill extends Equatable
+  final double baseline
+  PlotAreaFill copyWith({double? baseline, Color? fillColor, bool clearFillColor = false, double? fillOpacity})
+  final Color? fillColor
+  final double fillOpacity
+  PlotAreaFill({double baseline = 0.0, Color? fillColor, double fillOpacity = 0.3})
+  List<Object?> get props
+final class PlotChromeConfig extends Equatable
+  PlotChromeConfig copyWith({OpacityLayers? opacity, NiceStepResolver? stepResolver, double? targetPixelGap, double? smallCanvasGap, double? smallCanvasThreshold})
+  const PlotChromeConfig({OpacityLayers opacity = OpacityLayers.standard, NiceStepResolver stepResolver = LadderNiceStepResolver.decimal, double targetPixelGap = 80, double smallCanvasGap = 56, double smallCanvasThreshold = 400})
+  final OpacityLayers opacity
+  List<Object?> get props
+  final double smallCanvasGap
+  final double smallCanvasThreshold
+  static const PlotChromeConfig standard
+  final NiceStepResolver stepResolver
+  final double targetPixelGap
+typedef PlotCircle = ({Offset center, double radius})
+final class PlotConic extends Equatable
+  final double a
+  final double b
+  final double c
+  final double d
+  final double e
+  factory PlotConic.ellipse({required Offset focus1, required Offset focus2, required Offset point})
+  final double f
+  factory PlotConic.hyperbola({required Offset focus1, required Offset focus2, required Offset point})
+  const PlotConic({double a = 0, double b = 0, double c = 0, double d = 0, double e = 0, double f = 0})
+  factory PlotConic.parabola({required Offset focus, required (Offset, Offset) directrix})
+  (Offset, Offset)? polarLine(Offset point)
+  List<Object?> get props
+  static PlotConic? through(List<Offset> points)
+  double valueAt(Offset p)
+class PlotController extends ChangeNotifier
+  PoiHit? get activePoi
+  void animatePanZoom(PanZoom target)
+  bool get canRedo
+  bool get canUndo
+  Offset canvasToWorld(Offset canvas, {YAxisSide yAxis = YAxisSide.left})
+  void clearPoiSelection()
+  SnapResult? get cursorSnap
+  PlotFrameDiagnostic? get diagnostic
+  void dispose()
+  void fitToData()
+  PlotFrame? get frame
+  SnapResult? hitTest(Offset canvas, {double radius = 10})
+  List<PlotSeries> hitTestRect(Rect canvas)
+  bool get isAttached
+  bool isSelected(PlotSeries series)
+  void mutatePanZoom(PanZoom Function(PanZoom) mutator, {bool bypassClamp = false})
+  PlotController({PanZoom initialPanZoom = const PanZoom()})
+  PanZoom get panZoom
+  PlotParameters get parameters
+  void recordPanZoomHistory()
+  PanZoom? redo()
+  ViewportSpec get renderedBounds
+  void requestKeyboardFocus()
+  void resetViewport()
+  void selectSeries(Iterable<PlotSeries> series)
+  List<PlotSeries> get selectedSeries
+  void setHelpOverlayVisible(bool visible)
+  PlotSignals get signals
+  Offset snapToGrid(Offset world, {bool withMinor = false})
+  Future<Image> toImage({Size? size, double devicePixelRatio = 1.0, PlotImageLegend legend = PlotImageLegend.none, PlotTheme? theme})
+  Future<Uint8List?> toPng({Size? size, double devicePixelRatio = 1.0, PlotImageLegend legend = PlotImageLegend.none, PlotTheme? theme})
+  void toggleFullscreen()
+  void toggleSeries(PlotSeries series)
+  PanZoom? undo()
+  Offset worldToCanvas(Offset world, {YAxisSide yAxis = YAxisSide.left})
+  void zoomIn()
+  void zoomOut()
+  void zoomToRegion({required double xMin, required double xMax, required double yMin, required double yMax, bool animate = true})
+final class PlotDockButton extends PlotDockItem
+  final bool enabled
+  final IconData icon
+  const PlotDockButton({required IconData icon, required void Function() onPressed, required String tooltip, String? shortcut, bool enabled = true})
+  final void Function() onPressed
+  List<Object?> get props
+  final String? shortcut
+  final String tooltip
+final class PlotDockDivider extends PlotDockItem
+  const PlotDockDivider()
+  List<Object?> get props
+sealed class PlotDockItem extends Equatable
+  const factory PlotDockItem.divider()
+  bool get isDivider
+  const factory PlotDockItem({required IconData icon, required void Function() onPressed, required String tooltip, String? shortcut, bool enabled})
+final class PlotFrame extends Equatable
+  final PlotFrameDiagnostic? diagnostic
+  final ViewportSpec? fittedViewport
+  const PlotFrame({required List<SampledSeries> series, required int revision, ViewportSpec? fittedViewport, PlotSampleStatus status = PlotSampleStatus.complete, PlotFrameDiagnostic? diagnostic})
+  List<Object?> get props
+  final int revision
+  final List<SampledSeries> series
+  final PlotSampleStatus status
+final class PlotFrameDiagnostic extends Equatable
+  final PlotFrameFailureCause cause
+  final Object? error
+  final String message
+  const PlotFrameDiagnostic({required PlotFrameFailureCause cause, required String message, List<int>? partialIndices, Object? error, StackTrace? stackTrace})
+  final List<int>? partialIndices
+  List<Object?> get props
+  final StackTrace? stackTrace
+enum PlotFrameFailureCause
+  static const PlotFrameFailureCause engineFault
+  static const PlotFrameFailureCause expressionInvalid
+  static const PlotFrameFailureCause missingRenderer
+  const PlotFrameFailureCause()
+  static const PlotFrameFailureCause rangeDegenerate
+  static const PlotFrameFailureCause samplerThrew
+  static const PlotFrameFailureCause trajectoryBudgetExhausted
+  static const PlotFrameFailureCause unknown
+abstract final class PlotGeometry
+  static double angle(Offset point1, Offset vertex, Offset point2)
+  static (Offset, Offset) angleBisector(Offset point1, Offset vertex, Offset point2)
+  static bool areCollinear(Offset a, Offset b, Offset c, {double tolerance = 1e-9})
+  static bool areParallel((Offset, Offset) line1, (Offset, Offset) line2, {double tolerance = 1e-9})
+  static bool arePerpendicular((Offset, Offset) line1, (Offset, Offset) line2, {double tolerance = 1e-9})
+  static double circleArea(({Offset center, double radius}) circle)
+  static ({Offset center, double radius})? circumcircle(Offset a, Offset b, Offset c)
+  static Offset dilate(Offset point, double factor, {Offset center = Offset.zero})
+  static double distance(Offset a, Offset b)
+  static double distanceToSegment(Offset point, (Offset, Offset) segment)
+  static List<Offset> intersectCircles(({Offset center, double radius}) circle1, ({Offset center, double radius}) circle2)
+  static List<Offset> intersectLineCircle((Offset, Offset) line, ({Offset center, double radius}) circle)
+  static Offset? intersectLines((Offset, Offset) line1, (Offset, Offset) line2)
+  static Offset? invert(Offset point, ({Offset center, double radius}) circle)
+  static Offset midpoint(Offset a, Offset b)
+  PlotGeometry()
+  static (Offset, Offset) parallelLine((Offset, Offset) line, Offset point)
+  static (Offset, Offset) perpendicularBisector(Offset a, Offset b)
+  static (Offset, Offset) perpendicularLine((Offset, Offset) line, Offset point)
+  static bool pointInPolygon(Offset point, List<Offset> polygon)
+  static double polygonArea(List<Offset> vertices)
+  static Offset projectOnLine(Offset point, (Offset, Offset) line)
+  static Offset projectOnSegment(Offset point, (Offset, Offset) segment)
+  static Offset reflectInLine(Offset point, (Offset, Offset) line)
+  static Offset reflectInPoint(Offset point, Offset center)
+  static Offset rotate(Offset point, double angle, {Offset center = Offset.zero})
+  static double slope((Offset, Offset) line)
+  static List<Offset> smoothCurve(List<Offset> drawn, {required double tolerance})
+  static List<(Offset, Offset)> tangents(({Offset center, double radius}) circle, Offset point)
+sealed class PlotGrid extends Equatable
+  const PlotGrid()
+  static const PlotGrid none
+enum PlotImageLegend
+  static const PlotImageLegend below
+  static const PlotImageLegend inside
+  const PlotImageLegend()
+  static const PlotImageLegend none
+final class PlotInteraction extends Equatable
+  final bool autofocus
+  PlotInteraction copyWith({bool? enablePan, bool? enableZoom, bool? enableZoomToRect, bool? enableKeyboard, bool? enableCrosshair, bool? enableSnapToCurve, bool? enableSnapToGrid, bool? enableScrollZoom, bool? showZoomControls, bool? showFitButton, bool? showFullscreenButton, bool? showHelpButton, double? minZoom, double? maxZoom, bool? deferSeriesUpdateDuringPan, bool? autofocus, bool? showTangentOnSnap, bool? unboundedPan, bool? unboundedZoom, bool? enableMultiSelect, PoiVisibility? poiVisibility})
+  final bool deferSeriesUpdateDuringPan
+  final bool enableCrosshair
+  final bool enableKeyboard
+  final bool enableMultiSelect
+  final bool enablePan
+  final bool enableScrollZoom
+  final bool enableSnapToCurve
+  final bool enableSnapToGrid
+  final bool enableZoom
+  final bool enableZoomToRect
+  final double maxZoom
+  final double minZoom
+  const PlotInteraction({bool enablePan = true, bool enableZoom = true, bool enableZoomToRect = true, bool enableKeyboard = true, bool enableCrosshair = true, bool enableSnapToCurve = true, bool enableSnapToGrid = false, bool enableScrollZoom = true, bool showZoomControls = true, bool showFitButton = true, bool showFullscreenButton = true, bool showHelpButton = true, double minZoom = 0.1, double maxZoom = 50.0, bool deferSeriesUpdateDuringPan = false, bool autofocus = false, bool showTangentOnSnap = false, bool unboundedPan = false, bool unboundedZoom = false, bool enableMultiSelect = false, PoiVisibility poiVisibility = PoiVisibility.onSelected})
+  static const PlotInteraction none
+  final PoiVisibility poiVisibility
+  List<Object?> get props
+  final bool showFitButton
+  final bool showFullscreenButton
+  final bool showHelpButton
+  final bool showTangentOnSnap
+  final bool showZoomControls
+  static const PlotInteraction unbounded
+  final bool unboundedPan
+  final bool unboundedZoom
+typedef PlotLine = (Offset, Offset)
+enum PlotLineStyle
+  static const PlotLineStyle dashDot
+  static const PlotLineStyle dashed
+  static const PlotLineStyle dotted
+  static const PlotLineStyle longDash
+  const PlotLineStyle()
+  static const PlotLineStyle solid
+extension PlotLineStylePattern on PlotLineStyle
+  static const List<double> dashDotPattern
+  List<double>? get dashPattern
+  static const List<double> dashedPattern
+  static const List<double> dottedPattern
+  static const List<double> longDashPattern
+class PlotLocalizations
+  String get closeButton
+  String coordinates(String x, String y)
+  String dateTick(DateTime date, DateTickUnit unit)
+  String get decimalSeparator
+  String get dockExitFullscreen
+  String get dockFitToData
+  String get dockFullscreen
+  String get dockHelp
+  String get dockResetView
+  String get dockZoomIn
+  String get dockZoomOut
+  String fullDate(DateTime date, DateTickUnit unit)
+  String get helpClickHint
+  String get helpDialogTitle
+  String get helpDoubleClickHint
+  String get helpDoubleTapHint
+  String get helpDragHint
+  String get helpDragPointHint
+  String get helpKeyboardSectionTitle
+  String get helpMouseSectionTitle
+  String get helpMovePointAction
+  String get helpPanAction
+  String get helpPinchHint
+  String get helpPoiCycleAction
+  String get helpRedoAction
+  String get helpResetAction
+  String get helpScrollHint
+  String get helpSelectAction
+  String get helpSelectMoreAction
+  String get helpTapHint
+  String get helpTouchSectionTitle
+  String get helpUndoAction
+  String get helpZoomAction
+  String get helpZoomToAreaAction
+  String localizeNumber(String number)
+  String get moveDownAction
+  String get moveLeftAction
+  String get moveRightAction
+  String get moveUpAction
+  const PlotLocalizations()
+  String get nextPoiAction
+  String numberedSeries(String kind, int number)
+  static PlotLocalizations of(BuildContext context)
+  String plotSemanticsLabel({String? title})
+  String plotSemanticsPoi(String kindLabel, String coordinates, String seriesLabel)
+  String plotSemanticsRange(String axis, String min, String max)
+  String plotSemanticsSelectedSeries(List<String> seriesLabels)
+  String plotSemanticsSnap(String seriesLabel, String coordinates)
+  String plotSemanticsValue({required String view, required List<String> seriesLabels})
+  String get poiDetailDismissHint
+  String get poiDetailTitle
+  String poiKindLabel(PoiKind kind)
+  String poiSeriesLine(String seriesLabel)
+  String get previousPoiAction
+  String get samplingIndicatorLabel
+  String seriesKindLabel(PlotSeries series)
+  String seriesName(PlotSeries series, int index)
+  String get zoomLabel
+class PlotLocalizationsDelegate extends LocalizationsDelegate<PlotLocalizations>
+  bool isSupported(Locale locale)
+  Future<PlotLocalizations> load(Locale locale)
+  const PlotLocalizationsDelegate(Map<String, PlotLocalizations> translations)
+  bool shouldReload(PlotLocalizationsDelegate old)
+  final Map<String, PlotLocalizations> translations
+abstract final class PlotMath
+  static double brentRoot(double Function(double) f, double a, double b, {double tolerance = 1e-12, int maxIterations = 60})
+  static double chordDeviation(double ax, double ay, double bx, double by, double px, double py)
+  static ({double x, double y}) goldenSectionExtremum(double Function(double) f, double a, double b, {double tolerance = 1e-10, int maxIterations = 100, bool maximize = false})
+  PlotMath()
+  static ({double x, double y}) parabolicVertex(double x0, double y0, double x1, double y1, double x2, double y2)
+  static double quantizeToStep(double value, double step)
+  static List<RiemannRectangle> riemannRectangles(double Function(double) f, double a, double b, int partitionCount, RiemannMethod method)
+  static double riemannSum(double Function(double) f, double a, double b, int partitionCount, RiemannMethod method)
+  static bool segmentNeedsRefinement({required double ax, required double ay, required double bx, required double by, required double mx, required double my, required double width, required double height, double margin = 32, double threshold = 0.75})
+abstract final class PlotNumberFormatter
+  static String format(double value, {double? gridSpacing, double? largest})
+  static String formatDms(double degrees)
+  static String formatLogDecade(int logExponent)
+  static String? formatPi(double value, double gridSpacing)
+  static String formatRounded(double value, {int decimals = 2})
+  PlotNumberFormatter()
+  static int precisionForSpacing(double spacing)
+abstract class PlotOverlay
+  abstract Widget build(BuildContext context, PlotOverlayContext plot)
+  const PlotOverlay()
+final class PlotOverlayContext
+  final ValueListenable<PoiHit?> activePoi
+  final void Function() clearPoiSelection
+  ResolvedConfig get config
+  final PlotFrame? frame
+  const PlotOverlayContext({required PlotRenderContext view, required ValueListenable<Offset?> pointer, required ValueListenable<PoiHit?> activePoi, required void Function() clearPoiSelection, PlotFrame? frame})
+  PanZoom get panZoom
+  final ValueListenable<Offset?> pointer
+  final PlotRenderContext view
+sealed class PlotOverlayPosition extends Equatable
+  const factory PlotOverlayPosition.anchored({required AlignmentGeometry alignment, EdgeInsets margin})
+  const factory PlotOverlayPosition.following({EdgeInsets margin})
+  const PlotOverlayPosition()
+final class PlotParameters extends Equatable
+  double? [](String name)
+  static const PlotParameters empty
+  factory PlotParameters.from(Map<String, double> values)
+  bool get isEmpty
+  bool get isNotEmpty
+  const PlotParameters([Map<String, double> values = const {}])
+  List<Object?> get props
+  final Map<String, double> values
+  PlotParameters withValue(String name, double value)
+  PlotParameters withValues(Map<String, double> updates)
+final class PlotPoint extends Equatable
+  const PlotPoint.at(double x, double y)
+  factory PlotPoint.fromOffset(Offset offset)
+  static double? literalOf(String expression)
+  Offset? get literalOffset
+  const PlotPoint(String x, String y)
+  List<Object?> get props
+  Offset resolve(double Function(String) evaluate)
+  static double resolveScalar(String expression, double Function(String) evaluate)
+  String toString()
+  PlotPoint transformedBy(PlotTransform transform)
+  String get x
+  double? get xLiteral
+  String get y
+  double? get yLiteral
+  static const PlotPoint zero
+final class PlotPointer
+  final Offset canvas
+  final SnapResult? hit
+  const PlotPointer({required Offset canvas, required Offset world, required Offset snapped, SnapResult? hit})
+  final Offset snapped
+  final Offset world
+abstract interface class PlotProjection
+  abstract double mapX(double x)
+  abstract double mapY(double y)
+  abstract double mapYForAxis(double y, YAxisSide yAxis)
+  PlotProjection()
+  abstract double get zoom
+final class PlotRenderContext implements PlotProjection implements PlotProjection
+  bool ==(Object other)
+  Offset canvasToWorld(Offset canvas, [YAxisSide yAxis = YAxisSide.left])
+  final ResolvedConfig config
+  final Rect dataRect
+  String formatPoint(double x, double y, {YAxisSide side = YAxisSide.left})
+  String formatX(double x)
+  String formatY(double y, {YAxisSide side = YAxisSide.left})
+  int get hashCode
+  bool isXInRange(double x)
+  bool isYInRange(double y)
+  double mapX(double x)
+  double mapY(double y)
+  double mapYForAxis(double y, YAxisSide yAxis)
+  factory PlotRenderContext(ResolvedConfig config, PanZoom panZoom, Size size)
+  final PanZoom panZoom
+  final Size size
+  String toString()
+  double unmapX(double canvasX)
+  double unmapY(double canvasY)
+  double unmapYForAxis(double canvasY, YAxisSide yAxis)
+  double get worldCenterX
+  double get worldCenterY
+  double get worldRangeX
+  double get worldRangeY
+  Offset worldToCanvas(Offset world, [YAxisSide yAxis = YAxisSide.left])
+  final double xGridSpacing
+  final ViewportRange xRange
+  final double yGridSpacing
+  final ViewportRange yRange
+  ViewportRange yRangeFor(YAxisSide side)
+  double get zoom
+final class PlotRenderers extends Equatable
+  final Map<Type, void Function(Canvas, PlotRenderContext, PlotAnnotation)> annotations
+  final Map<ChromeLayer, ChromeRenderer> chrome
+  const PlotRenderers.empty()
+  PlotRenderers({Map<Type, SeriesRenderer> series = const {}, Map<Type, void Function(Canvas, PlotRenderContext, PlotAnnotation)> annotations = const {}, Map<ChromeLayer, ChromeRenderer> chrome = const {}})
+  List<Object?> get props
+  final Map<Type, SeriesRenderer> series
+  PlotRenderers withAnnotation<T extends PlotAnnotation>(void Function(Canvas, PlotRenderContext, T) painter)
+  PlotRenderers withChrome(ChromeLayer layer, ChromeRenderer renderer)
+  PlotRenderers withSeries<T extends Object>(SeriesRenderer renderer)
+final class PlotSampleRequest
+  final ResolvedConfig config
+  const PlotSampleRequest({required PlotSpec spec, required ResolvedConfig config, required PanZoom panZoom, required Size size, required int revision, PlotParameters parameters = PlotParameters.empty, PlotSamplingPhase phase = PlotSamplingPhase.settled})
+  final PanZoom panZoom
+  final PlotParameters parameters
+  final PlotSamplingPhase phase
+  final int revision
+  final Size size
+  final PlotSpec spec
+enum PlotSampleStatus
+  static const PlotSampleStatus complete
+  static const PlotSampleStatus error
+  const PlotSampleStatus()
+  static const PlotSampleStatus partial
+abstract interface class PlotSampler
+  PlotSampler()
+  abstract Future<PlotFrame> sample(PlotSampleRequest request)
+enum PlotSamplingPhase
+  static const PlotSamplingPhase interactive
+  const PlotSamplingPhase()
+  static const PlotSamplingPhase settled
+final class PlotSelectionStyle extends Equatable
+  final Color borderColor
+  final double borderWidth
+  PlotSelectionStyle copyWith({Color? fillColor, Color? borderColor, double? borderWidth})
+  final Color fillColor
+  const PlotSelectionStyle({Color fillColor = const Color(0x1A000000), Color borderColor = const Color(0xFF71717A), double borderWidth = 1.0})
+  List<Object?> get props
+abstract class PlotSeries extends Equatable
+  List<Object?> get baseProps
+  String? defaultLabel(int index)
+  final Object? id
+  final String? label
+  PlotSeries({String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  bool sameSeriesAs(PlotSeries? other)
+  final bool showInLegend
+  final SeriesStyle? style
+  PlotSeries? transformedBy(PlotTransform transform, {Object? id})
+  final bool visible
+  final YAxisSide yAxis
+final class PlotSignals
+  final ValueListenable<PoiHit?> activePoi
+  final ValueListenable<MouseCursor> cursor
+  final ValueListenable<SnapResult?> cursorSnap
+  final ValueListenable<PlotFrameDiagnostic?> diagnostic
+  final ValueListenable<PlotFrame?> frame
+  final ValueListenable<PoiHit?> hoveredPoi
+  final ValueListenable<PanZoom> panZoom
+  final ValueListenable<PlotParameters> parameters
+  final ValueListenable<List<PoiHit>> pinnedPois
+  final ValueListenable<Offset?> pointer
+  final ValueListenable<List<PlotSeries>> selectedSeries
+  final ValueListenable<Offset?> selectedSeriesPosition
+final class PlotSpec extends Equatable
+  PlotSpec copyWith({List<PlotSeries>? series, String? title, bool clearTitle = false})
+  List<Object> get duplicateIds
+  static const PlotSpec empty
+  factory PlotSpec.from(List<PlotSeries> series, {String? title})
+  const PlotSpec({required List<PlotSeries> series, String? title})
+  List<Object?> get props
+  final List<PlotSeries> series
+  final String? title
+final class PlotTheme extends Equatable
+  final Color annotationColor
+  final Color axisColor
+  final Color backgroundColor
+  final ControlDockStyle controlDock
+  final CoordinateReadoutStyle coordinateReadout
+  PlotTheme copyWith({List<Color>? seriesColors, bool clearSeriesColors = false, double? lineWidth, Color? axisColor, TextStyle? textStyle, bool clearTextStyle = false, TextStyle? tickLabelStyle, bool clearTickLabelStyle = false, TextStyle? titleStyle, bool clearTitleStyle = false, LegendStyle? legend, CoordinateReadoutStyle? coordinateReadout, CrosshairStyle? crosshair, Color? annotationColor, PlotSelectionStyle? selection, ControlDockStyle? controlDock, HelpOverlayStyle? helpOverlay, PinchZoomOverlayStyle? pinchZoomOverlay, Color? backgroundColor, Color? focusColor, EdgeInsets? padding, bool? skipOverlappingAnnotationLabels})
+  final CrosshairStyle crosshair
+  factory PlotTheme.dark()
+  final Color focusColor
+  factory PlotTheme.fromThemeData(ThemeData theme)
+  final HelpOverlayStyle helpOverlay
+  final LegendStyle legend
+  Color get legendTextColor
+  factory PlotTheme.light()
+  final double lineWidth
+  const PlotTheme({List<Color>? seriesColors, double lineWidth = 2.0, Color axisColor = NeutralPalette.shade800, TextStyle? textStyle, TextStyle? tickLabelStyle, TextStyle? titleStyle, LegendStyle legend = const LegendStyle(), CoordinateReadoutStyle coordinateReadout = const CoordinateReadoutStyle(), CrosshairStyle crosshair = const CrosshairStyle(), Color annotationColor = NeutralPalette.shade600, PlotSelectionStyle selection = const PlotSelectionStyle(), ControlDockStyle controlDock = const ControlDockStyle(), HelpOverlayStyle helpOverlay = const HelpOverlayStyle(), PinchZoomOverlayStyle pinchZoomOverlay = const PinchZoomOverlayStyle(), Color backgroundColor = Colors.white, Color focusColor = NeutralPalette.shade900, EdgeInsets padding = EdgeInsets.zero, bool skipOverlappingAnnotationLabels = true})
+  final EdgeInsets padding
+  final PinchZoomOverlayStyle pinchZoomOverlay
+  factory PlotTheme.print()
+  List<Object?> get props
+  factory PlotTheme.resolve({required PlotTheme light, required PlotTheme dark, required Brightness brightness})
+  final PlotSelectionStyle selection
+  final List<Color>? seriesColors
+  final bool skipOverlappingAnnotationLabels
+  final TextStyle? textStyle
+  final TextStyle? tickLabelStyle
+  final TextStyle? titleStyle
+abstract final class PlotToImage
+  PlotToImage()
+  static Future<ImageProvider<Object>?> toImageProvider({required PlotSpec spec, required ResolvedConfig config, required PanZoom panZoom, required PlotSampler sampler, required Size size, PlotParameters parameters = PlotParameters.empty, double devicePixelRatio = 1.0, PlotImageLegend legend = PlotImageLegend.none, TextDirection textDirection = TextDirection.ltr})
+  static Future<Uint8List?> toPng({required PlotSpec spec, required ResolvedConfig config, required PanZoom panZoom, required PlotSampler sampler, required Size size, PlotParameters parameters = PlotParameters.empty, double devicePixelRatio = 1.0, PlotImageLegend legend = PlotImageLegend.none, TextDirection textDirection = TextDirection.ltr})
+  static Future<Image> toUiImage({required PlotSpec spec, required ResolvedConfig config, required PanZoom panZoom, required PlotSampler sampler, required Size size, PlotParameters parameters = PlotParameters.empty, double devicePixelRatio = 1.0, PlotImageLegend legend = PlotImageLegend.none, TextDirection textDirection = TextDirection.ltr})
+final class PlotTool
+  final MouseCursor? cursor
+  const PlotTool({bool Function(PlotPointer)? onTap, bool Function(PlotPointer)? onDragStart, void Function(PlotPointer)? onDragUpdate, void Function(PlotPointer)? onDragEnd, DragSnapMode snapMode = DragSnapMode.snapToGrid, bool snapToMinorGrid = false, MouseCursor? cursor})
+  final void Function(PlotPointer)? onDragEnd
+  final bool Function(PlotPointer)? onDragStart
+  final void Function(PlotPointer)? onDragUpdate
+  final bool Function(PlotPointer)? onTap
+  final DragSnapMode snapMode
+  final bool snapToMinorGrid
+final class PlotTransform extends Equatable
+  double get angle
+  Offset apply(Offset point)
+  factory PlotTransform.dilation(double factor, {Offset center = Offset.zero})
+  PlotTransform get inverse
+  final bool mirrors
+  List<Object?> get props
+  factory PlotTransform.reflection((Offset, Offset) line)
+  factory PlotTransform.rotation(double angle, {Offset center = Offset.zero})
+  double get scale
+  PlotTransform then(PlotTransform next)
+  const PlotTransform.translation(Offset distance)
+class PoiDetailCard extends StatelessWidget
+  Widget build(BuildContext context)
+  const PoiDetailCard({Key? key, required PlotRenderContext view, required PoiHit? poi, required void Function() onDismiss})
+  final void Function() onDismiss
+  final PoiHit? poi
+  final PlotRenderContext view
+final class PoiDetailCardOverlay extends PlotOverlay
+  Widget build(BuildContext context, PlotOverlayContext plot)
+  const PoiDetailCardOverlay({PlotOverlayPosition position = const PlotOverlayPosition.anchored(alignment: Alignment.topLeft, margin: EdgeInsets.all(12))})
+  final PlotOverlayPosition position
+final class PoiHit extends Equatable
+  const PoiHit({required SampledPoint point, required PlotSeries series})
+  final SampledPoint point
+  List<Object?> get props
+  final PlotSeries series
+enum PoiKind
+  static const PoiKind asymptote
+  static const PoiKind inflection
+  static const PoiKind intersection
+  static const PoiKind maximum
+  static const PoiKind minimum
+  const PoiKind()
+  static const PoiKind root
+  static const PoiKind yIntercept
+enum PoiVisibility
+  static const PoiVisibility always
+  const PoiVisibility()
+  static const PoiVisibility none
+  static const PoiVisibility onSelected
+final class PointAnnotation extends PlotAnnotation
+  PointAnnotation copyWith({double? x, double? y, double? radius, String? label, bool clearLabel = false, TextStyle? labelStyle, bool clearLabelStyle = false, Color? color, bool clearColor = false})
+  final String? label
+  final TextStyle? labelStyle
+  const PointAnnotation({required double x, required double y, double radius = 6.0, String? label, TextStyle? labelStyle, Color? color})
+  List<Object?> get props
+  final double radius
+  final double x
+  final double y
+final class PointSeries extends PlotSeries
+  PointSeries copyWith({PlotPoint? position, bool? showLabel, LabelAnchor? labelAnchor, DragMode? dragMode, bool clearDragMode = false, String? xParam, bool clearXParam = false, String? yParam, bool clearYParam = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  final String? domainPredicate
+  final DragMode? dragMode
+  final LabelAnchor labelAnchor
+  PointSeries({required PlotPoint position, bool showLabel = false, LabelAnchor labelAnchor = LabelAnchor.above, DragMode? dragMode, String? xParam, String? yParam, String? domainPredicate, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final PlotPoint position
+  List<Object?> get props
+  final bool showLabel
+  DraggablePoint? toDraggablePoint()
+  PointSeries transformedBy(PlotTransform transform, {Object? id})
+  final String? xParam
+  final String? yParam
+enum PointShape
+  static const PointShape circle
+  static const PointShape cross
+  static const PointShape diamond
+  const PointShape()
+  static const PointShape square
+  static const PointShape triangle
+final class PolarGrid extends PlotGrid
+  final double? angleLabelStep
+  final Color? color
+  final int? concentricSubdivisions
+  PolarGrid copyWith({Color? color, bool clearColor = false, double? lineWidth, PlotLineStyle? lineStyle, bool? showMinor, int? minorSubdivisions, bool clearMinorSubdivisions = false, Color? minorColor, bool clearMinorColor = false, double? minorLineWidth, bool? showSubMinor, Color? subMinorColor, bool clearSubMinorColor = false, double? subMinorLineWidth, int? radialLineCount, int? concentricSubdivisions, bool clearConcentricSubdivisions = false, int? radialSubdivisions, bool clearRadialSubdivisions = false, bool? showMinorConcentric, bool clearShowMinorConcentric = false, bool? showMinorRadial, bool clearShowMinorRadial = false, bool? showRadiusLabels, bool? showAngleLabels, double? angleLabelStep, bool clearAngleLabelStep = false, bool? stickyAngleLabels})
+  static const PolarGrid detailed
+  final PlotLineStyle lineStyle
+  final double lineWidth
+  static const PolarGrid majorOnly
+  final Color? minorColor
+  final double minorLineWidth
+  final int? minorSubdivisions
+  const PolarGrid({Color? color, double lineWidth = 1.0, PlotLineStyle lineStyle = PlotLineStyle.solid, bool showMinor = true, int? minorSubdivisions, Color? minorColor, double minorLineWidth = 0.75, bool showSubMinor = false, Color? subMinorColor, double subMinorLineWidth = 0.5, int radialLineCount = 12, int? concentricSubdivisions, int? radialSubdivisions = 2, bool? showMinorConcentric, bool? showMinorRadial = true, bool showRadiusLabels = true, bool showAngleLabels = true, double? angleLabelStep, bool stickyAngleLabels = false})
+  List<Object?> get props
+  final int radialLineCount
+  final int? radialSubdivisions
+  final bool showAngleLabels
+  final bool showMinor
+  final bool? showMinorConcentric
+  final bool? showMinorRadial
+  final bool showRadiusLabels
+  final bool showSubMinor
+  final bool stickyAngleLabels
+  final Color? subMinorColor
+  final double subMinorLineWidth
+final class PolarSeries extends PlotSeries
+  PolarSeries copyWith({List<String>? rExpressions, String? thetaMin, String? thetaMax, List<Point<double>>? points, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend})
+  String? defaultLabel(int index)
+  final String? domainPredicate
+  PolarSeries.family({required List<String> rExpressions, String thetaMin = '0', String thetaMax = '2 * pi', String? domainPredicate, Object? id, bool visible = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true})
+  PolarSeries({required String rExpression, String thetaMin = '0', String thetaMax = '2 * pi', String? domainPredicate, Object? id, bool visible = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true})
+  PolarSeries.points({required List<Point<double>> points, Object? id, bool visible = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true})
+  final List<Point<double>>? points
+  List<Object?> get props
+  final List<String>? rExpressions
+  final String thetaMax
+  final String thetaMin
+final class PolygonSeries extends ShapeSeries
+  final bool closed
+  PolygonSeries copyWith({List<PlotPoint>? vertices, bool? closed, bool? filled, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final bool filled
+  PolygonSeries({required List<PlotPoint> vertices, bool closed = true, bool filled = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  factory PolygonSeries.regular({required PlotPoint center, required String radius, required int sides, String rotation = '0', bool filled = false, bool showLabel = false, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, String? label, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  PolygonSeries transformedBy(PlotTransform transform, {Object? id})
+  final List<PlotPoint> vertices
+class PositionedOverlay extends StatelessWidget
+  Widget build(BuildContext context)
+  final Widget child
+  final EdgeInsets inset
+  const PositionedOverlay({Key? key, required PlotOverlayPosition position, required EdgeInsets inset, required Widget child})
+  final PlotOverlayPosition position
+final class ProbeOverlay extends PlotOverlay
+  Widget build(BuildContext context, PlotOverlayContext plot)
+  final String Function(BuildContext, double, double)? labelBuilder
+  const ProbeOverlay({String Function(BuildContext, double, double)? labelBuilder})
+final class RaySeries extends ShapeSeries
+  RaySeries copyWith({PlotPoint? origin, PlotPoint? through, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  factory RaySeries.fromDirection({required PlotPoint origin, required Offset direction, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  RaySeries({required PlotPoint origin, required PlotPoint through, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final PlotPoint origin
+  List<Object?> get props
+  final PlotPoint through
+  RaySeries transformedBy(PlotTransform transform, {Object? id})
+final class RectangleSeries extends ShapeSeries
+  final PlotPoint center
+  RectangleSeries copyWith({PlotPoint? center, String? width, String? height, String? rotation, bool? filled, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final bool filled
+  final String height
+  RectangleSeries({required PlotPoint center, required String width, required String height, String rotation = '0', bool filled = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final String rotation
+  RectangleSeries transformedBy(PlotTransform transform, {Object? id})
+  final String width
+final class RegionBetweenSample extends Equatable
+  final double lower
+  const RegionBetweenSample(double x, double upper, double lower)
+  List<Object?> get props
+  final double upper
+  final double x
+final class RegionBetweenSeries extends PlotSeries
+  RegionBetweenSeries copyWith({String? upperExpression, String? lowerExpression, String? xMin, bool clearXMin = false, String? xMax, bool clearXMax = false, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend})
+  final String? domainPredicate
+  final String lowerExpression
+  RegionBetweenSeries({required String upperExpression, required String lowerExpression, String? xMin, String? xMax, String? domainPredicate, Object? id, bool visible = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true})
+  List<Object?> get props
+  final String upperExpression
+  final String? xMax
+  final String? xMin
+enum RegressionModel
+  static const RegressionModel exponential
+  static const RegressionModel linear
+  const RegressionModel()
+  static const RegressionModel polynomial
+final class RegressionSeries extends PlotSeries
+  RegressionSeries copyWith({List<Offset>? data, RegressionModel? model, int? degree, bool? showResiduals, int? sampleCount, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final List<Offset> data
+  final int degree
+  final RegressionModel model
+  RegressionSeries({required List<Offset> data, RegressionModel model = RegressionModel.linear, int degree = 2, bool showResiduals = false, int sampleCount = 120, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final int sampleCount
+  final bool showResiduals
+final class ResolvedConfig extends Equatable
+  final bool adaptGridToBackground
+  final List<PlotAnnotation> annotations
+  final bool boldText
+  final PlotChromeConfig chromeConfig
+  ResolvedConfig copyWith({ViewportSpec? viewport, PlotInteraction? interaction, PlotGrid? grid, AxisStyle? xAxis, AxisStyle? yAxis, SecondaryAxisSpec? rightYAxis, bool clearRightYAxis = false, List<PlotAnnotation>? annotations, bool clearAnnotations = false, ScaleSpec? scale, PlotTheme? theme, List<PlotSeries>? selectedSeries, bool? adaptGridToBackground, PlotChromeConfig? chromeConfig, PlotRenderers? renderers, String? title, bool clearTitle = false, TextScaler? textScaler, bool? boldText, PlotLocalizations? localizations})
+  final PlotGrid grid
+  final PlotInteraction interaction
+  final PlotLocalizations localizations
+  ResolvedConfig({ViewportSpec? viewport, PlotInteraction? interaction, PlotGrid? grid, AxisStyle xAxis = const AxisStyle(), AxisStyle yAxis = const AxisStyle(), SecondaryAxisSpec? rightYAxis, List<PlotAnnotation> annotations = const <PlotAnnotation>[], ScaleSpec? scale, PlotTheme? theme, List<PlotSeries> selectedSeries = const [], bool adaptGridToBackground = true, PlotChromeConfig chromeConfig = PlotChromeConfig.standard, PlotRenderers renderers = const PlotRenderers.empty(), String? title, TextScaler textScaler = TextScaler.noScaling, bool boldText = false, PlotLocalizations localizations = const PlotLocalizations()})
+  late final EdgeInsets padding
+  List<Object?> get props
+  final PlotRenderers renderers
+  List<Color> resolveSeriesColors(int count)
+  final SecondaryAxisSpec? rightYAxis
+  final ScaleSpec scale
+  final List<PlotSeries> selectedSeries
+  final TextScaler textScaler
+  TextStyle textStyle({TextStyle? style, Color? color, double fontSize = PlotConstants.labelFontSize, FontWeight? fontWeight})
+  final PlotTheme theme
+  final String? title
+  TextStyle get titleTextStyle
+  final ViewportSpec viewport
+  final AxisStyle xAxis
+  final AxisStyle yAxis
+final class ResolvedStep extends Equatable
+  final double major
+  final double minor
+  const ResolvedStep({required double major, required double minor})
+  List<Object?> get props
+enum RiemannMethod
+  static const RiemannMethod left
+  static const RiemannMethod midpoint
+  const RiemannMethod()
+  static const RiemannMethod right
+  static const RiemannMethod trapezoidal
+final class RiemannRectangle
+  final double height
+  final double left
+  final RiemannMethod method
+  const RiemannRectangle({required double left, required double right, required double height, required RiemannMethod method, required double sampleX, required double sampleY})
+  final double right
+  final double sampleX
+  final double sampleY
+final class SampledAngleSeries extends SampledSeries
+  bool get isDefined
+  const SampledAngleSeries(PlotSeries source, Offset point1, Offset vertex, Offset point2, double radius)
+  final Offset point1
+  final Offset point2
+  List<Object?> get props
+  final double radius
+  final Offset vertex
+final class SampledArcSeries extends SampledSeries
+  final Offset center
+  final double endAngle
+  bool get isDefined
+  const SampledArcSeries(PlotSeries source, Offset center, double radius, double startAngle, double endAngle)
+  List<Object?> get props
+  final double radius
+  final double startAngle
+final class SampledBarChartSeries extends SampledSeries
+  final List<BarChartItem> bars
+  const SampledBarChartSeries(PlotSeries source, List<BarChartItem> bars)
+  List<Object?> get props
+final class SampledBezierSeries extends SampledSeries
+  final int degree
+  bool get isDefined
+  const SampledBezierSeries(PlotSeries source, List<Offset> points, int degree)
+  final List<Offset> points
+  List<Object?> get props
+final class SampledBoxPlotSeries extends SampledSeries
+  final List<BoxPlotItem> boxes
+  const SampledBoxPlotSeries(PlotSeries source, List<BoxPlotItem> boxes)
+  List<Object?> get props
+final class SampledCircleSeries extends SampledSeries
+  final Offset center
+  bool get isDefined
+  const SampledCircleSeries(PlotSeries source, Offset center, double radius)
+  List<Object?> get props
+  final double radius
+final class SampledComplexPointSeries extends SampledSeries
+  const SampledComplexPointSeries(PlotSeries source, List<Offset> points)
+  final List<Offset> points
+  List<Object?> get props
+final class SampledConicSeries extends SampledSeries
+  final PlotConic conic
+  bool get isDefined
+  const SampledConicSeries(PlotSeries source, PlotConic conic)
+  List<Object?> get props
+final class SampledContourSeries extends SampledSeries
+  final SampledGrid grid
+  final List<double> levels
+  const SampledContourSeries(PlotSeries source, SampledGrid grid, {required List<double> levels})
+  List<Object?> get props
+final class SampledCurve extends Equatable
+  Path buildAreaFillPath(PlotProjection ctx, YAxisSide yAxis, double baselineCanvasY)
+  Path buildDashedPath(PlotProjection ctx, YAxisSide yAxis, List<double> dashPattern, {double phase = 0})
+  Path buildPath(PlotProjection ctx, YAxisSide yAxis)
+  double dashPhaseForX(PlotProjection ctx, YAxisSide yAxis, double anchorX)
+  ({double dx, double dy})? derivativeAt(double mathX)
+  SampledPoint? findNearest(Offset canvasPosition, PlotProjection ctx, YAxisSide yAxis, {double maxDistance = 20.0})
+  SampledPoint? findPoiHit(Offset canvasPosition, PlotProjection ctx, YAxisSide yAxis, {double maxRadius = 20.0})
+  const SampledCurve(List<SampledPoint> points, List<int> segmentStarts, {List<SampledPoint> pois = const []})
+  final List<SampledPoint> points
+  final List<SampledPoint> pois
+  List<Object?> get props
+  final List<int> segmentStarts
+final class SampledCurveSeries extends SampledSeries
+  final SampledCurve curve
+  const SampledCurveSeries(PlotSeries source, SampledCurve curve)
+  List<Object?> get props
+final class SampledDataSeries extends SampledSeries
+  final List<Offset> data
+  const SampledDataSeries(PlotSeries source, List<Offset> data)
+  List<Object?> get props
+final class SampledDotPlotSeries extends SampledSeries
+  final List<DotPlotItem> dots
+  const SampledDotPlotSeries(PlotSeries source, List<DotPlotItem> dots)
+  List<Object?> get props
+final class SampledEllipseSeries extends SampledSeries
+  final Offset center
+  bool get isDefined
+  const SampledEllipseSeries(PlotSeries source, Offset center, double radiusX, double radiusY, {double rotation = 0})
+  List<Object?> get props
+  final double radiusX
+  final double radiusY
+  final double rotation
+final class SampledFrequencyPolygonSeries extends SampledSeries
+  const SampledFrequencyPolygonSeries(PlotSeries source, List<FrequencyPolygonPoint> points)
+  final List<FrequencyPolygonPoint> points
+  List<Object?> get props
+final class SampledGrid extends Equatable
+  final int columns
+  const SampledGrid(List<double> values, {required int columns, required int rows, required AxisSpan x, required AxisSpan y})
+  List<Object?> get props
+  final int rows
+  final List<double> values
+  final AxisSpan x
+  final AxisSpan y
+final class SampledHeatmapSeries extends SampledSeries
+  final SampledGrid grid
+  final double maxZ
+  final double minZ
+  const SampledHeatmapSeries(PlotSeries source, SampledGrid grid, {required double minZ, required double maxZ})
+  List<Object?> get props
+final class SampledHiddenSeries extends SampledSeries
+  bool get isDefined
+  SampledHiddenSeries(PlotSeries source)
+final class SampledHistogramSeries extends SampledSeries
+  final List<HistogramItem> bins
+  const SampledHistogramSeries(PlotSeries source, List<HistogramItem> bins)
+  List<Object?> get props
+final class SampledImageSeries extends SampledSeries
+  final Offset center
+  final bool isDefined
+  const SampledImageSeries(PlotSeries source, {required Offset center, bool isDefined = true})
+  List<Object?> get props
+final class SampledImplicitSeries extends SampledSeries
+  final SampledGrid grid
+  const SampledImplicitSeries(PlotSeries source, SampledGrid grid, {required ImplicitOperator operator, required String rewrittenExpression})
+  final ImplicitOperator operator
+  List<Object?> get props
+  final String rewrittenExpression
+final class SampledLineSeries extends SampledSeries
+  bool get isDefined
+  const SampledLineSeries(PlotSeries source, Offset point1, Offset point2)
+  final Offset point1
+  final Offset point2
+  List<Object?> get props
+final class SampledNumberLineSeries extends SampledSeries
+  final double? max
+  final bool maxInclusive
+  final double? min
+  final bool minInclusive
+  const SampledNumberLineSeries(PlotSeries source, {required double? min, required bool minInclusive, required double? max, required bool maxInclusive, required double yLevel})
+  List<Object?> get props
+  final double yLevel
+final class SampledPoint extends Equatable
+  static const SampledPoint invalid
+  const SampledPoint({required double x, required double y, required bool valid, PoiKind? poiKind})
+  final PoiKind? poiKind
+  List<Object?> get props
+  final bool valid
+  final double x
+  final double y
+final class SampledPointSeries extends SampledSeries
+  const SampledPointSeries(PlotSeries source, double x, double y)
+  List<Object?> get props
+  final double x
+  final double y
+final class SampledPolygonSeries extends SampledSeries
+  bool get isDefined
+  const SampledPolygonSeries(PlotSeries source, List<Offset> vertices)
+  List<Object?> get props
+  final List<Offset> vertices
+final class SampledRawSeries extends SampledSeries
+  const SampledRawSeries(PlotSeries source)
+final class SampledRaySeries extends SampledSeries
+  final Offset direction
+  bool get isDefined
+  const SampledRaySeries(PlotSeries source, Offset origin, Offset direction)
+  final Offset origin
+  List<Object?> get props
+final class SampledRectangleSeries extends SampledSeries
+  final Offset center
+  List<Offset> get corners
+  final double height
+  bool get isDefined
+  const SampledRectangleSeries(PlotSeries source, Offset center, double width, double height, {double rotation = 0})
+  List<Object?> get props
+  final double rotation
+  final double width
+final class SampledRegionBetweenSeries extends SampledSeries
+  const SampledRegionBetweenSeries(PlotSeries source, List<RegionBetweenSample> samples)
+  List<Object?> get props
+  final List<RegionBetweenSample> samples
+final class SampledRegressionSeries extends SampledSeries
+  final List<Offset> fitted
+  const SampledRegressionSeries(PlotSeries source, List<Offset> fitted, List<({double observed, double predicted, double x})> samples)
+  List<Object?> get props
+  final List<({double observed, double predicted, double x})> samples
+final class SampledSegmentSeries extends SampledSeries
+  final Offset end
+  bool get isDefined
+  const SampledSegmentSeries(PlotSeries source, Offset start, Offset end)
+  List<Object?> get props
+  final Offset start
+abstract class SampledSeries extends Equatable
+  bool get isDefined
+  const SampledSeries(PlotSeries source)
+  List<SampledPoint> get pointsOfInterest
+  List<Object?> get props
+  final PlotSeries source
+  ViewportRange? get xExtent
+  ViewportRange? get yExtent
+final class SampledSlopeFieldSeries extends SampledSeries
+  final List<SlopeFieldSample> field
+  const SampledSlopeFieldSeries(PlotSeries source, List<SlopeFieldSample> field, List<SampledCurve> trajectories)
+  List<Object?> get props
+  final List<SampledCurve> trajectories
+final class SampledTableColumn extends Equatable
+  final Color? color
+  final String name
+  const SampledTableColumn(String name, List<double> values, {bool? showPoints, bool? showLines, Color? color})
+  List<Object?> get props
+  final bool? showLines
+  final bool? showPoints
+  final List<double> values
+final class SampledTableSeries extends SampledSeries
+  final List<SampledTableColumn> columns
+  const SampledTableSeries(PlotSeries source, List<SampledTableColumn> columns)
+  List<Object?> get props
+final class SampledTextSeries extends SampledSeries
+  const SampledTextSeries(PlotSeries source, {required double x, required double y})
+  List<Object?> get props
+  final double x
+  final double y
+final class SampledVector extends Equatable
+  final Offset delta
+  bool get isDefined
+  const SampledVector(Offset origin, Offset delta)
+  final Offset origin
+  List<Object?> get props
+  Offset get tip
+final class SampledVectorFieldSeries extends SampledSeries
+  final double? computedMaxMagnitude
+  final double? computedMinMagnitude
+  const SampledVectorFieldSeries(PlotSeries source, List<VectorFieldSample> samples, {double? computedMinMagnitude, double? computedMaxMagnitude})
+  List<Object?> get props
+  final List<VectorFieldSample> samples
+final class SampledVectorSeries extends SampledSeries
+  const SampledVectorSeries(PlotSeries source, List<SampledVector> vectors)
+  List<Object?> get props
+  final List<SampledVector> vectors
+final class ScaleSpec extends Equatable
+  final AngleUnit angleUnit
+  ScaleSpec copyWith({ScaleType? xScale, ScaleType? yScale, AxisType? xAxisType, AxisType? yAxisType, AngleUnit? angleUnit})
+  static const ScaleSpec dateTimeX
+  static const ScaleSpec dateTimeY
+  static const ScaleSpec logLog
+  static const ScaleSpec logX
+  static const ScaleSpec logY
+  const ScaleSpec({ScaleType xScale = ScaleType.linear, ScaleType yScale = ScaleType.linear, AxisType xAxisType = AxisType.numerical, AxisType yAxisType = AxisType.numerical, AngleUnit angleUnit = AngleUnit.radians})
+  List<Object?> get props
+  final AxisType xAxisType
+  final ScaleType xScale
+  final AxisType yAxisType
+  final ScaleType yScale
+enum ScaleType
+  static const ScaleType linear
+  static const ScaleType logarithmic
+  const ScaleType()
+final class SecondaryAxisSpec extends Equatable
+  SecondaryAxisSpec copyWith({double? yMin, double? yMax, AxisStyle? style})
+  const SecondaryAxisSpec({required double yMin, required double yMax, AxisStyle style = const AxisStyle()})
+  List<Object?> get props
+  final AxisStyle style
+  final double yMax
+  final double yMin
+final class SegmentSeries extends ShapeSeries
+  SegmentSeries copyWith({PlotPoint? start, PlotPoint? end, bool? showSlope, bool? showLabel, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  final PlotPoint end
+  SegmentSeries({required PlotPoint start, required PlotPoint end, bool showSlope = false, bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final bool showSlope
+  final PlotPoint start
+  SegmentSeries transformedBy(PlotTransform transform, {Object? id})
+abstract class SeriesRenderer
+  bool covers(Offset canvasPosition, PlotRenderContext ctx, SampledSeries sampled)
+  bool isBackdrop(SampledSeries sampled)
+  const SeriesRenderer()
+  abstract void render(Canvas canvas, PlotRenderContext ctx, SampledSeries series, Color color)
+  SampledSeries? sample(PlotSeries series, SeriesSampleContext context)
+  SnapResult? snapTo(Offset canvasPosition, PlotRenderContext ctx, SampledSeries sampled)
+abstract final class SeriesRendererRegistry
+  static Iterable<Type> get builtInTypes
+  static bool hasBuiltIn<T extends PlotSeries>()
+  SeriesRendererRegistry()
+  static SeriesRenderer? rendererFor(PlotSeries series)
+final class SeriesSampleContext
+  double evaluate(String expression, double x)
+  final bool interactive
+  const SeriesSampleContext({required PlotRenderContext render, required PlotParameters parameters, required ExpressionParser parser, required bool interactive})
+  final PlotParameters parameters
+  final ExpressionParser parser
+  final PlotRenderContext render
+final class SeriesStyle extends Equatable
+  final ArrowDirection arrows
+  final Color? color
+  SeriesStyle copyWith({Color? color, bool clearColor = false, Color? fillColor, bool clearFillColor = false, double? fillOpacity, bool clearFillOpacity = false, double? lineWidth, bool clearLineWidth = false, List<double>? dashPattern, bool clearDashPattern = false, PointShape? pointShape, bool clearPointShape = false, double? pointRadius, bool clearPointRadius = false, double? opacity, bool clearOpacity = false, ArrowDirection? arrows, bool? showPois, bool clearShowPois = false, bool? showIntersections, List<Color>? listColors, bool clearListColors = false})
+  final List<double>? dashPattern
+  final Color? fillColor
+  final double? fillOpacity
+  final double? lineWidth
+  final List<Color>? listColors
+  const SeriesStyle({Color? color, Color? fillColor, double? fillOpacity, double? lineWidth, List<double>? dashPattern, PointShape? pointShape, double? pointRadius, double? opacity, ArrowDirection arrows = ArrowDirection.none, bool? showPois, bool showIntersections = false, List<Color>? listColors})
+  final double? opacity
+  final double? pointRadius
+  final PointShape? pointShape
+  List<Object?> get props
+  final bool showIntersections
+  final bool? showPois
+class SeriesTraceAnimation extends StatefulWidget
+  final Color? activeColor
+  State<SeriesTraceAnimation> createState()
+  final Duration duration
+  final PlotInteraction? interaction
+  const SeriesTraceAnimation({Key? key, required ParametricSeries series, required double tStart, required double tEnd, Duration duration = const Duration(seconds: 4), bool reverse = true, bool playing = true, Color? shadowColor, Color? activeColor, PlotTheme? theme, PlotInteraction? interaction, ViewportSpec? viewport, PlotParameters parameters = PlotParameters.empty})
+  final PlotParameters parameters
+  final bool playing
+  final bool reverse
+  final ParametricSeries series
+  final Color? shadowColor
+  final double tEnd
+  final double tStart
+  final PlotTheme? theme
+  final ViewportSpec? viewport
+abstract class ShapeSeries extends PlotSeries
+  List<Object?> get baseProps
+  ShapeSeries({bool showLabel = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final bool showLabel
+final class SlopeFieldSample extends Equatable
+  final double dx
+  final double dy
+  const SlopeFieldSample(double x, double y, double dx, double dy)
+  List<Object?> get props
+  final double x
+  final double y
+final class SlopeFieldSeries extends PlotSeries
+  SlopeFieldSeries copyWith({String? expression, int? resolution, List<Offset>? initialConditions, int? stepCount, bool clearStepCount = false, Color? trajectoryColor, bool clearTrajectoryColor = false, double? trajectoryWidth, bool clearTrajectoryWidth = false, double? fieldOpacity, double? fieldLineWidth, bool clearFieldLineWidth = false, bool? showArrowheads, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  final String expression
+  final double? fieldLineWidth
+  final double fieldOpacity
+  final List<Offset> initialConditions
+  static const int maxInitialConditions
+  static const int maxStepCount
+  SlopeFieldSeries({required String expression, int resolution = 20, List<Offset> initialConditions = const [], int? stepCount, Color? trajectoryColor, double? trajectoryWidth, double fieldOpacity = 0.4, double? fieldLineWidth, bool showArrowheads = true, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final int resolution
+  final bool showArrowheads
+  final int? stepCount
+  final Color? trajectoryColor
+  final double? trajectoryWidth
+final class SnapResult extends Equatable
+  const SnapResult({required double x, required double y, required double pixelDistance, required PlotSeries series})
+  final double pixelDistance
+  List<Object?> get props
+  final PlotSeries series
+  final double x
+  final double y
+class StaticPlot extends StatefulWidget
+  final List<PlotAnnotation> annotations
+  final PlotChromeConfig chromeConfig
+  State<StaticPlot> createState()
+  final PlotGrid grid
+  final Widget Function(BuildContext, LatexAnnotation)? latexBuilder
+  final Widget Function(BuildContext, PlotSeries, String)? legendLabelBuilder
+  StaticPlot({Key? key, required PlotSpec spec, ViewportSpec? viewport, PlotGrid grid = const CartesianGrid(), AxisStyle xAxis = const AxisStyle(), AxisStyle yAxis = const AxisStyle(), SecondaryAxisSpec? rightYAxis, List<PlotAnnotation> annotations = const [], Widget Function(BuildContext, LatexAnnotation)? latexBuilder, Widget Function(BuildContext, PlotSeries, String)? legendLabelBuilder, Widget Function(BuildContext, TextSeries)? textSeriesBuilder, ScaleSpec? scale, PlotTheme? theme, PlotParameters parameters = PlotParameters.empty, PlotSampler? sampler, PlotChromeConfig chromeConfig = PlotChromeConfig.standard, PlotRenderers renderers = const PlotRenderers.empty()})
+  final PlotParameters parameters
+  final PlotRenderers renderers
+  final SecondaryAxisSpec? rightYAxis
+  final PlotSampler sampler
+  final ScaleSpec? scale
+  final PlotSpec spec
+  final Widget Function(BuildContext, TextSeries)? textSeriesBuilder
+  final PlotTheme? theme
+  final ViewportSpec? viewport
+  final AxisStyle xAxis
+  final AxisStyle yAxis
+final class StepLadder extends Equatable
+  final double base
+  static const StepLadder decimal
+  final List<double> major
+  final List<int> minor
+  const StepLadder({required double base, required List<double> major, required List<int> minor})
+  static const StepLadder pi
+  static const StepLadder piOverThree
+  List<Object?> get props
+final class SyncExpressionSampler implements PlotSampler implements PlotSampler
+  ViewportSpec? fit(PlotSampleRequest request, {ViewportSpec viewport = const vp.ViewportSpec()})
+  SyncExpressionSampler({ExpressionParser? parser, int curveCacheSizePerKind = 32})
+  ExpressionParser get parser
+  Future<PlotFrame> sample(PlotSampleRequest request)
+final class TableColumn extends Equatable
+  final Color? color
+  TableColumn copyWith({String? name, List<double>? values, bool clearValues = false, String? expression, bool clearExpression = false, bool? showPoints, bool clearShowPoints = false, bool? showLines, bool clearShowLines = false, Color? color, bool clearColor = false, RegressionModel? regressionModel, bool clearRegressionModel = false, int? regressionDegree, bool? regressionShowResiduals, DragMode? dragMode, bool clearDragMode = false, String? xParam, bool clearXParam = false, String? yParam, bool clearYParam = false})
+  final DragMode? dragMode
+  const TableColumn.expression(String name, String expression, {bool? showPoints, bool? showLines, Color? color, RegressionModel? regressionModel, int regressionDegree = 2, bool regressionShowResiduals = false, DragMode? dragMode, String? xParam, String? yParam})
+  final String? expression
+  bool get isComputed
+  final String name
+  List<Object?> get props
+  final int regressionDegree
+  final RegressionModel? regressionModel
+  final bool regressionShowResiduals
+  final bool? showLines
+  final bool? showPoints
+  DraggablePoint? toDraggablePoint()
+  RegressionSeries? toRegressionSeries(List<double> values, {String? label})
+  const TableColumn.values(String name, List<double> values, {bool? showPoints, bool? showLines, Color? color, RegressionModel? regressionModel, int regressionDegree = 2, bool regressionShowResiduals = false, DragMode? dragMode, String? xParam, String? yParam})
+  final List<double>? values
+  final String? xParam
+  final String? yParam
+final class TableSeries extends PlotSeries
+  final List<TableColumn> columns
+  TableSeries copyWith({List<TableColumn>? columns, bool? showPoints, bool? showLines, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  TableSeries({required List<TableColumn> columns, bool showPoints = true, bool showLines = false, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  final bool showLines
+  final bool showPoints
+final class TextAnnotation extends PlotAnnotation
+  TextAnnotation copyWith({double? x, double? y, String? text, TextStyle? textStyle, bool clearTextStyle = false, Offset? offset, double? rotation, Color? color, bool clearColor = false})
+  const TextAnnotation({required double x, required double y, required String text, TextStyle? textStyle, Offset offset = Offset.zero, double rotation = 0.0, Color? color})
+  final Offset offset
+  List<Object?> get props
+  final double rotation
+  final String text
+  final TextStyle? textStyle
+  final double x
+  final double y
+final class TextSeries extends PlotSeries
+  TextSeries copyWith({String? text, PlotPoint? position, double? fontSize, TextAlign? textAlign, Offset? offset, double? rotation, bool? widgetOverlay, Map<String, double>? substitutions, bool clearSubstitutions = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, YAxisSide? yAxis, bool? showInLegend, String? domainPredicate, bool clearDomainPredicate = false, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  final String? domainPredicate
+  final double fontSize
+  TextSeries({required String text, required PlotPoint position, double fontSize = 14.0, TextAlign textAlign = TextAlign.center, Offset offset = Offset.zero, double rotation = 0.0, bool widgetOverlay = false, Map<String, double>? substitutions, String? domainPredicate, String? label, SeriesStyle? style, Color? color, YAxisSide yAxis = YAxisSide.left, bool showInLegend = false, Object? id, bool visible = true})
+  final Offset offset
+  final PlotPoint position
+  List<Object?> get props
+  String resolvedText({String Function(String)? localizeNumber})
+  final double rotation
+  static String substituteValues(String text, Map<String, double> values, {String Function(String)? localizeNumber})
+  final Map<String, double>? substitutions
+  final String text
+  final TextAlign textAlign
+  TextSeries transformedBy(PlotTransform transform, {Object? id})
+  final bool widgetOverlay
+typedef TextSeriesBuilder = Widget Function(BuildContext, TextSeries)
+final class ValidExpression extends ExpressionCheck
+  const ValidExpression({required String normalized, required Set<String> variables})
+  final String normalized
+  final Set<String> variables
+final class VectorFieldSample extends Equatable
+  final double dx
+  final double dy
+  final double magnitude
+  const VectorFieldSample(double x, double y, double dx, double dy, double magnitude)
+  List<Object?> get props
+  final double x
+  final double y
+final class VectorFieldSeries extends PlotSeries
+  VectorFieldSeries copyWith({String? dxExpression, String? dyExpression, int? resolution, bool? normalize, List<Color>? magnitudeColors, bool clearMagnitudeColors = false, double? minMagnitude, bool clearMinMagnitude = false, double? maxMagnitude, bool clearMaxMagnitude = false, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  String defaultLabel(int index)
+  final String dxExpression
+  final String dyExpression
+  final List<Color>? magnitudeColors
+  final double? maxMagnitude
+  final double? minMagnitude
+  VectorFieldSeries({required String dxExpression, required String dyExpression, int resolution = 20, bool normalize = true, List<Color>? magnitudeColors, double? minMagnitude, double? maxMagnitude, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  final bool normalize
+  List<Object?> get props
+  final int resolution
+final class VectorItem extends Equatable
+  factory VectorItem.at({required double x, required double y, required double dx, required double dy})
+  VectorItem copyWith({PlotPoint? origin, String? dx, String? dy})
+  final String dx
+  double? get dxLiteral
+  final String dy
+  double? get dyLiteral
+  Offset? get literalDelta
+  VectorItem({required PlotPoint origin, required String dx, required String dy})
+  final PlotPoint origin
+  List<Object?> get props
+  VectorItem transformedBy(PlotTransform transform)
+final class VectorSeries extends PlotSeries
+  final double arrowLength
+  VectorSeries copyWith({List<VectorItem>? vectors, double? arrowLength, String? label, bool clearLabel = false, SeriesStyle? style, bool clearStyle = false, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide? yAxis, bool? showInLegend, Object? id, bool clearId = false, bool? visible})
+  VectorSeries({required List<VectorItem> vectors, double arrowLength = 8.0, String? label, SeriesStyle? style, Color? color, double? lineWidth, List<double>? dashPattern, YAxisSide yAxis = YAxisSide.left, bool showInLegend = true, Object? id, bool visible = true})
+  List<Object?> get props
+  VectorSeries transformedBy(PlotTransform transform, {Object? id})
+  final List<VectorItem> vectors
+final class VerticalLineAnnotation extends PlotAnnotation
+  VerticalLineAnnotation copyWith({double? x, String? label, bool clearLabel = false, TextStyle? labelStyle, bool clearLabelStyle = false, Color? color, bool clearColor = false, double? lineWidth, bool clearLineWidth = false, List<double>? dashPattern, bool clearDashPattern = false})
+  final List<double>? dashPattern
+  final String? label
+  final TextStyle? labelStyle
+  final double? lineWidth
+  const VerticalLineAnnotation({required double x, String? label, TextStyle? labelStyle, Color? color, double? lineWidth, List<double>? dashPattern})
+  List<Object?> get props
+  final double x
+final class ViewportRange extends Equatable
+  final double max
+  final double min
+  const ViewportRange(double min, double max)
+  List<Object?> get props
+  double get range
+final class ViewportSpec extends Equatable
+  ViewportSpec copyWith({double? xMin, double? xMax, double? yMin, double? yMax, bool? lockAspectRatio})
+  bool get fitsX
+  bool get fitsXMax
+  bool get fitsXMin
+  bool get fitsY
+  bool get fitsYMax
+  bool get fitsYMin
+  bool get isFitted
+  final bool? lockAspectRatio
+  const ViewportSpec({double? xMin, double? xMax, double? yMin, double? yMax, bool? lockAspectRatio})
+  List<Object?> get props
+  const ViewportSpec.square(double range, {bool? lockAspectRatio})
+  double get xMax
+  double get xMin
+  double get yMax
+  double get yMin
+enum YAxisSide
+  static const YAxisSide left
+  const YAxisSide()
+  static const YAxisSide right

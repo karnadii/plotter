@@ -1,0 +1,44 @@
+name: plotter
+description: >-
+  Interactive graphs of formulas, equations, shapes and data, like a graphing
+  calculator: move, zoom, read values, drag points and export a PNG.
+version: 1.0.0-rc.1
+homepage: https://github.com/karnadii/plotter
+repository: https://github.com/karnadii/plotter
+issue_tracker: https://github.com/karnadii/plotter/issues
+topics:
+  - plot
+  - chart
+  - graph
+  - math
+  - geometry
+screenshots:
+  - description: Interactive playground and searchable gallery of graph examples.
+    path: screenshots/gallery.png
+  - description: Two curves with the area between them.
+    path: screenshots/functions.png
+  - description: A triangle with its circumcircle and an angle.
+    path: screenshots/shapes.png
+  - description: Polar curves on a dark polar grid.
+    path: screenshots/polar.png
+  - description: A heatmap with a circle from an equation.
+    path: screenshots/fields.png
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  equatable: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # A second opinion for the tests of the formula parser.
+  math_expressions: ^3.2.0
+
+workspace:
+  - example
