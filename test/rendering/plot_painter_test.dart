@@ -1,7 +1,7 @@
 import 'dart:math';
 import 'dart:ui' show Canvas, ImageByteFormat, Picture, PictureRecorder;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/rendering/painters/chrome_plot_painter.dart';

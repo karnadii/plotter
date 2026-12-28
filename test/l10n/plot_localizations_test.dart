@@ -1,7 +1,13 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
+
+Finder findTooltip(Pattern message) => find.byWidgetPredicate((widget) {
+  if (widget is! Tooltip) return false;
+  final text = widget.message ?? widget.richMessage?.toPlainText() ?? '';
+  return message is RegExp ? message.hasMatch(text) : text == message;
+});
 
 class _Indonesian extends PlotLocalizations {
   const _Indonesian();
@@ -147,10 +153,10 @@ void main() {
 
     await show(const Locale('en'));
     expect(find.text('Circle 1'), findsOneWidget);
-    expect(find.byTooltip('Zoom In (+)'), findsOneWidget);
+    expect(findTooltip('Zoom In (+)'), findsOneWidget);
     await show(const Locale('id'));
     expect(find.text('Lingkaran 1'), findsOneWidget);
-    expect(find.byTooltip('Perbesar (+)'), findsOneWidget);
+    expect(findTooltip('Perbesar (+)'), findsOneWidget);
     await show(const Locale('en'));
     expect(find.text('Circle 1'), findsOneWidget);
   });

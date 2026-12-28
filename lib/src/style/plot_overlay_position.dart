@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:equatable/equatable.dart';
 
 /// How an overlay is positioned on the plot canvas.

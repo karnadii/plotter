@@ -1,7 +1,7 @@
 // Guard tests for LinkedPanZoomGroup. The group links plots
 // through their PlotControllers, so these run against real attached plots.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 

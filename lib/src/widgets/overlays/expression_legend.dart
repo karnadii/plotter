@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/text_direction.dart';
 import '../../core/plot_number_formatter.dart';

@@ -6,7 +6,7 @@ agree on it before you spend time.
 
 ## Set up
 
-You need Flutter 3.47.1, the version in `.tool-versions`.
+You need Flutter 3.50.2, the version in `.tool-versions`.
 
 ```bash
 flutter pub get

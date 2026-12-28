@@ -1,9 +1,15 @@
 import 'dart:ui' show PointerDeviceKind, SemanticsAction;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
+
+Finder findTooltip(Pattern message) => find.byWidgetPredicate((widget) {
+  if (widget is! Tooltip) return false;
+  final text = widget.message ?? widget.richMessage?.toPlainText() ?? '';
+  return message is RegExp ? message.hasMatch(text) : text == message;
+});
 
 const _bounds = ViewportSpec(
   xMin: -5,
@@ -61,10 +67,10 @@ void main() {
     );
     await tester.pumpWidget(build('en'));
     await tester.pumpAndSettle();
-    expect(find.byTooltip('Zoom In (+)'), findsOneWidget);
+    expect(findTooltip('Zoom In (+)'), findsOneWidget);
     await tester.pumpWidget(build('fr'));
     await tester.pumpAndSettle();
-    expect(find.byTooltip('Zoomer (+)'), findsOneWidget);
+    expect(findTooltip('Zoomer (+)'), findsOneWidget);
     await tester.tap(find.byIcon(Icons.help_outline));
     await tester.pump(const Duration(seconds: 1));
     await tester.pumpAndSettle();

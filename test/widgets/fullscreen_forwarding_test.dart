@@ -4,10 +4,16 @@
 // `PlotWiring.initialPanZoom` with a shared controller.
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/widgets/overlays/control_dock.dart';
+
+Finder findTooltip(Pattern message) => find.byWidgetPredicate((widget) {
+  if (widget is! Tooltip) return false;
+  final text = widget.message ?? widget.richMessage?.toPlainText() ?? '';
+  return message is RegExp ? message.hasMatch(text) : text == message;
+});
 
 const _surface = Size(400, 400);
 
@@ -343,7 +349,7 @@ void main() {
     await tester.pumpAndSettle();
     controller.toggleFullscreen();
     await tester.pumpAndSettle();
-    expect(find.byTooltip(RegExp('^EXIT FULLSCREEN')), findsOneWidget);
+    expect(findTooltip(RegExp('^EXIT FULLSCREEN')), findsOneWidget);
     final context = tester.element(find.byType(Plot));
     expect(Theme.of(context).brightness, Brightness.dark);
     expect(Directionality.of(context), TextDirection.rtl);

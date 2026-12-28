@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'pages/advanced_animation_page.dart';
 import 'pages/animated_series_page.dart';

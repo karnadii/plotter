@@ -3,7 +3,7 @@
 // exact rebuild, and anything the affine map cannot describe must rebuild.
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/rendering/drawing/curve_path_cache.dart';

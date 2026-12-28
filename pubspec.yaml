@@ -32,11 +32,13 @@ dependencies:
   flutter:
     sdk: flutter
   equatable: ^3.0.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  cupertino_ui: ^1.1.8
   # A second opinion for the tests of the formula parser.
   math_expressions: ^3.2.0
 

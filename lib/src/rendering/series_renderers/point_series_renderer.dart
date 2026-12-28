@@ -1,7 +1,7 @@
 import '../../config/drag_mode.dart';
 import '../../core/label_layout_cache.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../series/plot_series.dart';
 import '../../core/guards.dart';

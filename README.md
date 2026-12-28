@@ -16,7 +16,7 @@ calculator.
 | ![Polar curves on a dark polar grid](screenshots/polar.png) | ![A heatmap with a circle from an equation](screenshots/fields.png) |
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plotter/plotter.dart';
 
 class Graph extends StatelessWidget {

@@ -10,7 +10,7 @@
 // `AnimatedParameter.initial`, or else where the animation is, so that
 // the first tick does not jump.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 

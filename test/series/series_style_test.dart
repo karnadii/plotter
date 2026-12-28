@@ -2,7 +2,7 @@
 // tri-state (null = follow PlotInteraction.poiVisibility) so that a colour, width
 // or opacity never silently switches a series' points of interest off.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/rendering/painters/plot_painter.dart';

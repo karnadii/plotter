@@ -4,7 +4,7 @@ import '../../core/guards.dart';
 
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../config/plot_grid.dart';
 import '../../core/grid_spacing_calculator.dart';

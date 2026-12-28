@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../drawing/halo_text.dart';
 import '../../annotation/plot_annotation.dart';

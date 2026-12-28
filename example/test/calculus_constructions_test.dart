@@ -1,7 +1,7 @@
 // Every tab of the calculus/constructions
 // showcase must render, switch, and react to the shared parameter slider.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';

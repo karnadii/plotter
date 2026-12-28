@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart' show internal;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../annotation/plot_annotation.dart';
 import '../config/axis_style.dart';

@@ -15,7 +15,7 @@ const _shared = '''
 // ignore_for_file: type=lint, unused_element, unused_import
 import 'dart:math' as math;
 import 'dart:ui' as ui;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plotter/plotter.dart';
 
 late BuildContext context;
@@ -65,7 +65,7 @@ void setState(void Function() change) => change();
 /// The start of a test that draws what each sample shows.
 const _draw = '''
 import 'dart:ui' as ui;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'shared.dart' hide pi;
@@ -288,8 +288,8 @@ Iterable<_Sample> _samplesOf(String path) sync* {
   };
   final hidden = declared.isEmpty ? '' : ' hide ${declared.join(', ')}';
   add("import 'shared.dart'$hidden;");
-  if (!sample.code.contains("import 'package:flutter/material.dart'")) {
-    add("import 'package:flutter/material.dart';");
+  if (!sample.code.contains("import 'package:material_ui/material_ui.dart'")) {
+    add("import 'package:material_ui/material_ui.dart';");
   }
   if (!sample.code.contains("import 'package:plotter/plotter.dart'")) {
     add("import 'package:plotter/plotter.dart';");

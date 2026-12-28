@@ -1,7 +1,7 @@
 // Smoke test for the animation stress page: all three scenarios must build
 // and swap without throwing, with the shared transport and per-track rows.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 

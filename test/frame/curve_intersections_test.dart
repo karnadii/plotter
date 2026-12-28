@@ -10,7 +10,7 @@
 //   * SeriesStyle.showIntersections defaults to false
 //   * PlotPainter draws intersection dots only when the flag is on
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/sampling/curves/curve_sampler.dart';

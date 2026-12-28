@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// One cached halo layout, tied to the source painter it was derived from.
 final class _HaloEntry {

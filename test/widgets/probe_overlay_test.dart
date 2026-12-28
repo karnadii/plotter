@@ -1,7 +1,7 @@
 // Guard tests for ProbeOverlay.
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/config/viewport_spec.dart' as vp;

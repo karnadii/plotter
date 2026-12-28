@@ -23,7 +23,11 @@ const List<_Check> _checks = [
     ],
     directory: '.',
   ),
-  (name: 'Analyzer', command: ['flutter', 'analyze'], directory: '.'),
+  (
+    name: 'Analyzer',
+    command: ['flutter', 'analyze', '--fatal-infos'],
+    directory: '.',
+  ),
   (name: 'Tests', command: ['flutter', 'test'], directory: '.'),
   (
     name: 'Tests of the example',

@@ -1,6 +1,6 @@
 # Plotter Gallery
 
-Use Flutter 3.47.1 to run the [Plotter](../README.md) examples locally.
+Use Flutter 3.50.2 to run the [Plotter](../README.md) examples locally.
 
 ```bash
 cd example

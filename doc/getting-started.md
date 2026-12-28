@@ -12,13 +12,13 @@ dependencies:
 Then `flutter pub get`.
 
 **Requirements:** Flutter 3.47 or newer (Dart 3.13). The package is
-developed and tested against Flutter 3.47.1; see the repository's
+developed and tested against Flutter 3.50.2; see the repository's
 [`.tool-versions`](../.tool-versions).
 
 ## Hello world
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plotter/plotter.dart';
 
 void main() => runApp(const MaterialApp(home: Scaffold(body: _Demo())));
@@ -302,7 +302,7 @@ the host keeps full control of mode (`repeat(reverse: true)`,
 the slider UI.
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plotter/plotter.dart';
 
 class AnimatedDemo extends StatefulWidget {

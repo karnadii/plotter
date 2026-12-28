@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Returns [child] unchanged when [opacity] is 1.0, otherwise wraps
 /// it in an [Opacity] widget.

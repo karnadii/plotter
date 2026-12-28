@@ -2,7 +2,7 @@
 // their dedicated canvas path; a custom kind is drawn by the painter registered
 // for it in the plot's `PlotRenderers.withAnnotation`.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../annotation/plot_annotation.dart';
 import '../plot_render_context.dart';

@@ -2,7 +2,7 @@ import 'package:flutter/foundation.dart'
     show SynchronousFuture, ValueListenable;
 import 'package:flutter/gestures.dart'
     show PointerDeviceKind, PointerHoverEvent;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/config/viewport_spec.dart' as vp;

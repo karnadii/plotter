@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../rendering/resolved_config.dart';
 import '../rendering/painters/chrome_plot_painter.dart';

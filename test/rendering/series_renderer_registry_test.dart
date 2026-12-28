@@ -1,7 +1,7 @@
 // Guard tests for the built-in SeriesRendererRegistry table and the per-plot
 // PlotRenderers that are the only way to add or override a renderer.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/rendering/painters/plot_painter.dart';

@@ -7,7 +7,7 @@
 // plain viewport motion, and they still update when the inputs they do
 // depend on change.
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plotter/plotter.dart';
 import 'package:plotter/src/widgets/overlays/control_dock.dart';

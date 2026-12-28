@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 import 'dart:ui' show VertexMode, Vertices;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../series/plot_series.dart';
 import '../../frame/plot_frame.dart';

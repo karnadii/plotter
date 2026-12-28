@@ -5,7 +5,7 @@ Every text of a plot, on the screen and for a screen reader, comes from
 language, extend it and hand it to a `PlotLocalizationsDelegate`:
 
 ```dart sketch
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:plotter/plotter.dart';
 

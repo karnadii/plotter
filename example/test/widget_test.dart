@@ -1,6 +1,6 @@
 // Smoke test for the plotter example app (all desktop platforms).
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:plotter_example/main.dart';
