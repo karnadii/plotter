@@ -13,8 +13,6 @@ topics:
   - math
   - geometry
 screenshots:
-  - description: Interactive playground and searchable gallery of graph examples.
-    path: screenshots/gallery.png
   - description: Two curves with the area between them.
     path: screenshots/functions.png
   - description: A triangle with its circumcircle and an angle.
